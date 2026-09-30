@@ -5,10 +5,10 @@ The **Vitals Initiative** (filed as **VITAL Initiative** and **THE-VITALS-INITIA
 | Vitals Initiative | |
 |---|---|
 | **Type** | Soul synthesis heritage project |
-| **Lead** | [[Characters/Executive/Batista-Cakewalk\|Batista Cakewalk]] |
+| **Lead** | [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] |
 | **Location** | Sector D deep site |
 | **Method** | 15 percent essence starter culture |
-| **Result** | V-5 / [[Characters/Family/Leo-Cakewalk\|Leo Cakewalk]], 98.2 percent sync |
+| **Result** | V-5 / [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]], 98.2 percent sync |
 | **Status** | Sanctioned April 14 1986 |
 | **First appearance** | `VITALS-INITIATIVE` |
 

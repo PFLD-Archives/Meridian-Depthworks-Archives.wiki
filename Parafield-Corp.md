@@ -8,7 +8,7 @@
 | **Type** | Private research corporation |
 | **Founded** | 1936 |
 | **Headquarters** | Meridian, Northminster |
-| **CEO** | [[Characters/Executive/Batista-Cakewalk\|Batista Cakewalk]] |
+| **CEO** | [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] |
 | **Subsidiaries** | [[Meridian Depthworks Centre]] |
 | **Status** | Active |
 
