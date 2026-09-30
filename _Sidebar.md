@@ -41,4 +41,4 @@ Family
 
 Systems
 
-* [[Characters/Systems/FAMS|FAMS]]
+* [[FAMS|Characters/Systems/FAMS]]

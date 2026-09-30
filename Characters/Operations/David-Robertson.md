@@ -29,7 +29,7 @@ Warm, wry, practical. Responds to paradigm shifts with hospitality and task acce
 * [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] — Confidant
 * [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Peer
 * [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Care recipient
-* [[Characters/Systems/FAMS|FAMS]] — Supervising system
+* [[FAMS|Characters/Systems/FAMS]] — Supervising system
 * [[Ruby Roberson|Characters/Operations/Ruby-Roberson]] — Fiancée and supervisor
 * [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Close friend, bonded over quiet competence
 * [[Patrick Anderson|Characters/Operations/Patrick-Anderson]] — Prank target turned physical adversary; Robertson won their fight

@@ -5,7 +5,7 @@ This page is the quick roster. Solo profiles live in the Characters folder with 
 * [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] CEO and Prime Minister, reactor architect, Vitals lead, father to Leo
 * [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] Unauthorized builder of the handheld rig (1882 to 2085), brother, Uncle P
 * [[Randi Mathias|Characters/Executive/Randi-Mathias]] Site Director (1975 to 2063), operations and conscience of the facility
-* [[Characters/Systems/FAMS|FAMS]] Facility Automated Management System, infrastructure with opinions
+* [[FAMS|Characters/Systems/FAMS]] Facility Automated Management System, infrastructure with opinions
 * [[Elena Voss|Characters/Operations/Elena-Voss]] Senior physicist, safety voice with memory of 87
 * [[Marcus Feld|Characters/Operations/Marcus-Feld]] Materials engineer, walls and shielding first
 * [[David Robertson|Characters/Operations/David-Robertson]] Senior scientist (1966 to 2055), calibration to childcare, R:O supervisor
@@ -50,7 +50,7 @@ Facility Automated Management System. Older files sometimes shorten the role to 
 
 Runs autocontrol, seals sectors, handles intercoms, logs incidents, wipes floors, tunes life support. Clinical most days, startlingly frank at pressure points. Always listening.
 
-Full profile: [[Characters/Systems/FAMS|FAMS]]
+Full profile: [[FAMS|Characters/Systems/FAMS]]
 
 ## Dr. Elena Voss
 
@@ -78,13 +78,13 @@ Pulled from calibration into Sector D and stayed. Recognized perfect stabilizati
 
 Shy scientist (1972 to 2024). Spent most of his time as a simple scientist despite partial R:O duties. Close friends with David Robertson. Died in a car accident six years after the facility reopened.
 
-Full profile: [[Characters/Operations/Clyde-Harry|Clyde Harry]]
+Full profile: [[Clyde Harry|Characters/Operations/Clyde-Harry]]
 
 ## Patrick Anderson
 
 P.S.O personnel (1968 to 2019). Known for pranking David Robertson, which escalated to a physical fight that Robertson won. Murdered by a gunshot wound to the head from a 7.62x51mm round. Case unsolved.
 
-Full profile: [[Characters/Operations/Patrick-Anderson|Patrick Anderson]]
+Full profile: [[Patrick Anderson|Characters/Operations/Patrick-Anderson]]
 
 Full profile: [[David Robertson|Characters/Operations/David-Robertson]]
 

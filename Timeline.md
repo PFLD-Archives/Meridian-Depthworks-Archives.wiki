@@ -21,11 +21,11 @@ Chronology of dated references with placement for undated technical doctrine.
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md` (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | `LOGS/2019/11-12/FAMS-Java-Confrontation.md` (draft) |
 | November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | `LOGS/2023/11-14/FAMS-Open-Source-Discovery.md` (draft) |
-| 2024 | Clyde Harry dies in car accident | [[Characters/Operations/Clyde-Harry|Clyde Harry]] |
+| 2024 | Clyde Harry dies in car accident | [[Clyde Harry|Characters/Operations/Clyde-Harry]] |
 | 2055 | David Robertson dies of brain tumors | [[David Robertson|Characters/Operations/David-Robertson]] |
 | 2063 | Randi Mathias dies of heart complications | [[Randi Mathias|Characters/Executive/Randi-Mathias]] |
 | 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] |
-| 2019 | Patrick Anderson murdered by gunshot wound to the head | [[Characters/Operations/Patrick-Anderson|Patrick Anderson]] |
+| 2019 | Patrick Anderson murdered by gunshot wound to the head | [[Patrick Anderson|Characters/Operations/Patrick-Anderson]] |
 | Ongoing | C-2500 operations, SOP ignitions, Acheron readiness, override drills | `PSI-SOP-B-REAC`, `PSI-C2500-SPEC-68` |
 
 ## Notes

@@ -28,7 +28,7 @@ Newborn. Orange aura with heartbeat matched pulsing in fluid. Gurgling vocalizat
 * [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] — Uncle
 * [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Protector by protocol
 * [[David Robertson|Characters/Operations/David-Robertson]] — Care provider
-* [[Characters/Systems/FAMS|FAMS]] — Guardian system
+* [[FAMS|Characters/Systems/FAMS]] — Guardian system
 
 ## Appearances
 

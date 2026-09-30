@@ -30,7 +30,7 @@ Direct, dry, procedure oriented. Communicates risk in legal and operational term
 * [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] — Commander and friend
 * [[David Robertson|Characters/Operations/David-Robertson]] — Peer in Vitals inner circle
 * [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Protectee
-* [[Characters/Systems/FAMS|FAMS]] — Operational partner
+* [[FAMS|Characters/Systems/FAMS]] — Operational partner
 
 ## Appearances
 

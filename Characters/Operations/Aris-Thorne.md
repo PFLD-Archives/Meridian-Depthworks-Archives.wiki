@@ -25,7 +25,7 @@ Direct and informal, comfortable addressing the facility AI as a peer. Uses dry 
 
 ## Relationships
 
-* [[F.A.M.S.|FAMS]] — Interview subject who answered candidly
+* [[F.A.M.S.|Characters/Systems/FAMS]] — Interview subject who answered candidly
 * Corporate leadership — Skeptical external authority
 
 ## Appearances

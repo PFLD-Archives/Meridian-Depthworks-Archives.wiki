@@ -36,7 +36,7 @@ Rapid, performative, improvisational. Narrates builds aloud, celebrates results 
 * [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Nephew
 * [[Elena Voss|Characters/Operations/Elena-Voss]] — Safety critic
 * [[Marcus Feld|Characters/Operations/Marcus-Feld]] — Materials auditor
-* [[Characters/Systems/FAMS|FAMS]] — Logging observer
+* [[FAMS|Characters/Systems/FAMS]] — Logging observer
 
 ## Appearances
 

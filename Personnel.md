@@ -68,7 +68,7 @@ The four personnel who manually ejected the fuel cells during the October 1987 T
 
 * [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] — Independent research
 * [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Vitals survivor
-* [[Characters/Systems/FAMS|FAMS]] — Facility AI
+* [[FAMS|Characters/Systems/FAMS]] — Facility AI
 
 See [[Key Figures]] for the quick roster and [[Timeline]] for service dates.
 
