@@ -14,7 +14,6 @@ Navigation
 Characters
 
 * [[Key Figures]]
-* [[Characters-Index|Characters Hub]]
 
 Executive
 
