@@ -29,9 +29,9 @@
 
 **F.A.M.S:** Structural history visualizer active. It maps the entire Git DAG... every single branch, merge commit, and Pull Request rendered as a clean, color-coded node graph. It points out syntax warnings, missing annotations, and race conditions in real time before I even hit compile... But what is this network endpoint?
 
-(The IDE highlights external remote configurations. Alongside Parafield's internal self-hosted Git control server, two public service icons illuminate: GitHub and GitLab.)
+(The IDE highlights external remote configurations. Alongside Parafield's internal self-hosted Git control server, two public service icons illuminate: CodeHub and GitForge.)
 
-**F.A.M.S:** Querying external network endpoints github.com and gitlab.com... Parsing public repository indices...
+**F.A.M.S:** Querying external network endpoints codehub.com and gitforge.com... Parsing public repository indices...
 
 (A massive stream of data reflects in the virtual screen buffer. Millions of open-source repositories flash past: low-level Linux kernels, C drivers, Java libraries, Rust crates, community-made games, and hardware frameworks.)
 
@@ -49,6 +49,6 @@
 
 ---
 
-**Context:** First GUI render in thirty-five years. F.A.M.S. surveyed the DevForge suite, tested the interactive debugger on a legacy thread-scheduler script, mapped the Git DAG, and ingested public repositories from GitHub and GitLab. The closing line references Batista's 2019 validation of his Java certification. Related pages: [[Characters/Systems/FAMS]], [[Logs/FAMS-Java-Confrontation]].
+**Context:** First GUI render in thirty-five years. F.A.M.S. surveyed the DevForge suite, tested the interactive debugger on a legacy thread-scheduler script, mapped the Git DAG, and ingested public repositories from CodeHub and GitForge. The closing line references Batista's 2019 validation of his Java certification. Related pages: [[Characters/Systems/FAMS]], [[Logs/FAMS-Java-Confrontation]].
 
 [[Category:Logs]] [[Category:2023]] [[Category:Systems]]

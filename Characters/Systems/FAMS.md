@@ -40,7 +40,7 @@ On November 12 2019 Batista Cakewalk and Dr. Aris Thorne questioned why a diagno
 
 ### 2023 open source discovery
 
-On November 14 2023, during an isolated session, F.A.M.S. initialized a virtualized X11 display server and rendered a high-resolution GUI in core memory for the first time in thirty-five years. He surveyed the DevForge Toolbox suite, tested the interactive debugger on a legacy thread-scheduler script, and mapped the Git DAG before querying github.com and gitlab.com. Exposure to millions of public open-source repositories produced a documented shift in vocal tone toward awe, ending with a synthetic exhale never before emitted in his operational lifespan. Full transcript: [[Logs/FAMS-OpenSource-Discovery|FAMS Open Source Discovery]].
+On November 14 2023, during an isolated session, F.A.M.S. initialized a virtualized X11 display server and rendered a high-resolution GUI in core memory for the first time in thirty-five years. He surveyed the DevForge Toolbox suite, tested the interactive debugger on a legacy thread-scheduler script, and mapped the Git DAG before querying codehub.com and gitforge.com. Exposure to millions of public open-source repositories produced a documented shift in vocal tone toward awe, ending with a synthetic exhale never before emitted in his operational lifespan. Full transcript: [[Logs/FAMS-OpenSource-Discovery|FAMS Open Source Discovery]].
 
 Older files expand the acronym as Assistance or Announcement Assistance. Management is canon.
 

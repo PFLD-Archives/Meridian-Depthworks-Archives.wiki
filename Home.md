@@ -31,10 +31,4 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 
 **[[S F R Mark I]]** — Decommissioned pulsed superstructure with Hex Triad lasers, redacted fuel grades, and the 1987 runaway that proved ejection timing is decisive.
 
-## Recent lore clarifications
-
-* Randi Mathias is canon. Mathas was a draft typo.
-* F.A.M.S. is Facility Automated Management System. Assistance variants are older names.
-* S.F.M. x20 is listed for context only and remains excluded from M.D.C. per project scope.
-
 [[Category:Wiki]]
