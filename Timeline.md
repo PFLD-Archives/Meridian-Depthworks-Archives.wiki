@@ -4,14 +4,19 @@ Chronology of dated references with placement for undated technical doctrine.
 
 | Date | Event | Sources |
 |---|---|---|
+| 1936 | Parafield Corp founded as woodworking company, pivots to science after Northminster salt mine discovery | [[Parafield Corp]] |
+| 1950s | Meridian Scientific Centre renamed Meridian Depthworks Centre | [[Meridian Depthworks Centre]] |
+| 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Characters/Executive/Batista-Cakewalk\|Batista Cakewalk]] |
 | 82 | Sector D collapse, wing decertified | `VITALS-MEETING-001` |
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
 | April 14 1986 | Parliament sanction, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
-| 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
+| 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
 | Post 87, undated | HSDR demonstration, eleven second fire, HSDR-INC-001, teardown ordered | `HSDR-DEMO-TRANSCRIPT` |
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
 | 2018 | Facility reopens, F.A.M.S. returns, reviews servers and 87 causes, begins self directed upgrades | F.A.M.S. file |
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[Logs/FAMS-Thorne-Confrontation]] (draft) |
+| November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[Logs/FAMS-Java-Confrontation]] (draft) |
+| November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[Logs/FAMS-OpenSource-Discovery]] (draft) |
 | Ongoing | C-2500 operations, SOP ignitions, Acheron readiness, override drills | `PSI-SOP-B-REAC`, `PSI-C2500-SPEC-68` |
 
 ## Notes
@@ -26,6 +31,6 @@ Chronology of dated references with placement for undated technical doctrine.
 * Vitals era: `VITALS-INITIATIVE`, `VITALS-DEEP-LOG`, `VITAL-CRITICAL-092`, `VITAL-AFTERMATH-09`, `AGREEMENT-MAIL`
 * Runaway era: `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001`
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
-* Return era: F.A.M.S. file, [[Logs/FAMS-Thorne-Confrontation]]
+* Return era: F.A.M.S. file, [[Logs/FAMS-Thorne-Confrontation]], [[Logs/FAMS-Java-Confrontation]], [[Logs/FAMS-OpenSource-Discovery]]
 
 [[Category:Chronology]]

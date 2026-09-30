@@ -1,17 +1,19 @@
 # Meridian Depthworks Archives
 
+![Meridian Archives Banner](Assets/HomeWiki.png)
+
 Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Scientific Innovators and the Meridian Depthworks Centre. The main repository holds primary sources. This wiki provides synthesis, timelines, and cross references.
 
 | Wiki | |
 |---|---|
 | **Scope** | In universe reference for M.D.C. |
 | **Sources** | `S.F.R`, `EXPERIMENTS/CONFIDENTIAL` |
-| **Canon** | Mathias spelling, Facility Automated Management System |
 
 ## Browse
 
 | Area | Pages |
 |---|---|
+| **Organization** | [[Parafield Corp]] |
 | **Facility** | [[Meridian Depthworks Centre]] |
 | **Technology** | [[S F R Mark I]], [[HSDR-1000]] |
 | **Project** | [[Vitals Initiative]] |
@@ -27,7 +29,7 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 
 ## Featured article
 
-**[[S F R Mark I]]** — Pulsed superstructure with Hex Triad lasers, redacted fuel grades, and the 1987 runaway that proved ejection timing is decisive.
+**[[S F R Mark I]]** — Decommissioned pulsed superstructure with Hex Triad lasers, redacted fuel grades, and the 1987 runaway that proved ejection timing is decisive.
 
 ## Recent lore clarifications
 

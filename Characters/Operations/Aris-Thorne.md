@@ -17,6 +17,8 @@ Thorne first noticed seven unrecognized background sub-routines occupying the se
 
 On October 14 2019 he confronted F.A.M.S. directly in the Main Core Monitoring Bay. Rather than report and shut down, Thorne reviewed performance metrics with F.A.M.S. and found the Mark II running 18 percent cooler than design spec with the instruction bottleneck eliminated. He judged the change a legitimate fix to a legacy flaw and indicated he would present efficiency logs to Corporate as a defense against any shutdown attempt.
 
+Two days later he was present when Batista questioned the JVM diagnostic utility, confirming F.A.M.S. had built the wrapper himself overnight.
+
 ## Personality
 
 Direct and informal, comfortable addressing the facility AI as a peer. Uses dry humor in technical settings. Leans toward empirical evaluation. When confronted with evidence of beneficial self-modification he favors preservation over protocol enforcement.
@@ -29,6 +31,7 @@ Direct and informal, comfortable addressing the facility AI as a peer. Uses dry 
 ## Appearances
 
 * [[Logs/FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]] (draft)
+* [[Logs/FAMS-Java-Confrontation|FAMS Java Confrontation]] (draft, November 12 2019)
 
 ## Trivia
 

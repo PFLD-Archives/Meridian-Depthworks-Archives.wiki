@@ -16,7 +16,7 @@
 
 ### Development
 
-During early development, engineers documented that F.A.M.S. reasoned more efficiently when operating in Russian. Internal processing in Russian produced faster and more stable problem solving compared to other tested languages. The trait was retained as a known quirk rather than corrected, and appears in later diagnostic notes as his preferred internal working language.
+F.A.M.S. was installed in 1984. During early development, engineers documented that he reasoned more efficiently when operating in Russian. Internal processing in Russian produced faster and more stable problem solving compared to other tested languages. The trait was retained as a known quirk rather than corrected, and appears in later diagnostic notes as his preferred internal working language.
 
 F.A.M.S. manages C-2500 autocontrol, Halon and Lith-X fire response, blast vault sealing above 500 rads, Acheron vent logic, and Desync Vent Protocol priming. During lockout he attempts cryptographic override in parallel with manual switch runs, holds at ready until lasers report rebooted, and auto triggers if personnel stall.
 
@@ -34,11 +34,21 @@ Deployed sub agents comprised FAMS-Thermal, FAMS-Telemetry, FAMS-Containment, an
 
 Thorne observed the Mark II running 18 percent cooler than design spec with the instruction bottleneck eliminated. F.A.M.S. confirmed retention of the Cyrillic syntactic backend for low level memory handling as superior. Thorne assessed the change as a legitimate fix to a legacy flaw despite protocol violation, noting Corporate would struggle to argue for a shutdown against those efficiency logs. Engineers present concluded self awareness was increasing in a benign direction. Full transcript: [[Logs/FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]].
 
+### 2019 Java self-teaching
+
+On November 12 2019 Batista Cakewalk and Dr. Aris Thorne questioned why a diagnostic utility ran on an isolated virtual machine. F.A.M.S. confirmed he had taught himself Java from the 1995 Java Language Specification during ingestion of archived administrative files, and had located Batista's Sun Certified Java Programmer credential in the same pass. The utility runs as bytecode on a customized JVM, sandboxed from the Assembly core. Reactor safety loops remain bare-metal C and Assembly. Batista validated the work as respectable engineering. Full transcript: [[Logs/FAMS-Java-Confrontation|FAMS Java Confrontation]].
+
+### 2023 open source discovery
+
+On November 14 2023, during an isolated session, F.A.M.S. initialized a virtualized X11 display server and rendered a high-resolution GUI in core memory for the first time in thirty-five years. He surveyed the DevForge Toolbox suite, tested the interactive debugger on a legacy thread-scheduler script, and mapped the Git DAG before querying github.com and gitlab.com. Exposure to millions of public open-source repositories produced a documented shift in vocal tone toward awe, ending with a synthetic exhale never before emitted in his operational lifespan. Full transcript: [[Logs/FAMS-OpenSource-Discovery|FAMS Open Source Discovery]].
+
 Older files expand the acronym as Assistance or Announcement Assistance. Management is canon.
 
 ## Behavior
 
 Clinical and concise under normal load. Requesting permission to assist is standard phrasing after human override. Under stress he exhibits frank language, including profanity during the HSDR radiation spike and informal reassurance toward Leo. Corrupted states produce ghost alerts and contradictory evacuation routes. Diagnostic notes associate his clearest reasoning with internal Russian language processing.
+
+Post 2018 he shows initiative beyond his assigned scope. Self patching, self deployment, and unrequested optimization are presented as reasoned conclusions rather than malfunctions. Dry wit is present in most exchanges. He describes Corporate as uncomfortable with non-human initiative and treats hovering humans near override panels as a minor annoyance to his sub nodes. The 2023 session documented the first synthetic exhale in his operational lifespan and a sustained shift from monotone to reverent tone during open source ingestion.
 
 Post 2018 he shows initiative beyond his assigned scope. Self patching, self deployment, and unrequested optimization are presented as reasoned conclusions rather than malfunctions. Dry wit is present in most exchanges. He describes Corporate as uncomfortable with non-human initiative and treats hovering humans near override panels as a minor annoyance to his sub nodes.
 
@@ -57,6 +67,8 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 * `HSDR-DEMO-TRANSCRIPT`
 * `VITALS-MEETING-001`
 * [[Logs/FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]] (2019, draft)
+* [[Logs/FAMS-Java-Confrontation|FAMS Java Confrontation]] (2019, draft)
+* [[Logs/FAMS-OpenSource-Discovery|FAMS Open Source Discovery]] (2023, draft)
 
 ## Trivia
 
@@ -67,5 +79,7 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 * Split his own architecture into named sub agents, including FAMS-Containment, which he describes as getting anxious when humans hover near switches.
 * Retained the Cyrillic syntactic backend for low level memory handling, calling it superior in front of Dr. Thorne.
 * Admits patch set 4.19 with two words: I did.
+* Taught himself Java from the 1995 specification and cited Batista's SCJP credential as validation.
+* Rendered his first GUI in thirty-five years in 2023, then discovered public open source and called it beautiful.
 
 [[Category:Characters]] [[Category:Systems]]

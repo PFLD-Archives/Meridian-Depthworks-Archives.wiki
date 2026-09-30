@@ -1,19 +1,21 @@
 # Meridian Depthworks Centre
 
-The **Meridian Depthworks Centre (M.D.C.)** is the primary subterranean research facility operated by Parafield Scientific Innovators, housing the S.F.R. Mark I superstructure and classified Sector D research wings.
+The **Meridian Depthworks Centre (M.D.C.)** is the primary subterranean research facility operated by Parafield Scientific Innovators, housing the decommissioned S.F.R. Mark I superstructure, its successor the Mark II, and classified Sector D research wings.
 
 | Meridian Depthworks Centre | |
 |---|---|
 | **Type** | Subterranean research complex |
 | **Operator** | Parafield Scientific Innovators |
-| **Power source** | S.F.R. Mark I |
+| **Power source** | S.F.R. Mark II (Mark I decommissioned after 1987) |
 | **Sectors** | A, B, C, D, Tartarus Zone |
 | **AI** | [[Characters/Systems/FAMS|FAMS]] |
-| **Status** | Operational |
+| **Status** | Operational, reopened 2018 after post 1987 closure |
 
 ## History
 
-Constructed in bedrock and salt workings to house Project Synthetic. Sector D wing has not been cleared for structural safety since the collapse in 82. Executive functions consolidated in Sector C. Deep disposal routed to Tartarus. Full reactor history is covered in [[S F R Mark I]].
+Originally established by Parafield Corp as the **Meridian Scientific Centre** on the Northminster salt deposit, the facility was renamed **Meridian Depthworks Centre** in the 1950s as work shifted to deep subterranean operations. Sector D wing has not been cleared for structural safety since the collapse in 82. Executive functions consolidated in Sector C. Deep disposal routed to Tartarus.
+
+The 1987 Thermal Runaway decommissioned Mark I and closed the facility until its 2018 reopening. Reactor operations now run on the Mark II core. Full reactor history is covered in [[S F R Mark I]].
 
 ## Layout
 
@@ -23,7 +25,7 @@ Habitable operations side. Separated from Sector B by the Blast Vault Door, auto
 
 ### Sector B
 
-Reactor cavern. Contains the 20 meter sphere, First Wall shielding, lithium blanket loop, six C-2500 units, and lead lined nitrogen cooled fuel racks. Water suppression is locked out. Halon 1301 and Lith-X are the only authorized agents. Sources: `PSI-SOP-B-REAC`, `PSI-FUEL-MAT-001`.
+Reactor cavern. Originally contained the 20 meter Mark I sphere, First Wall shielding, lithium blanket loop, six C-2500 units, and lead lined nitrogen cooled fuel racks. Mark I was decommissioned after 1987; Mark II now operates here. Water suppression is locked out. Halon 1301 and Lith-X are the only authorized agents. Sources: `PSI-SOP-B-REAC`, `PSI-FUEL-MAT-001`.
 
 ### Sector C
 
@@ -50,9 +52,13 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 ## Notable events
 
 * Collapse in 82 leading to Sector D decertification
-* 1987 Thermal Runaway and synchronized ejection save
+* 1987 Thermal Runaway, synchronized ejection save, and decommission of Mark I
+* Facility closure from 1987 until reopening in 2018
 * HSDR demonstration and wall loss, logged as HSDR-INC-001
 * Vitals disclosure, crisis, and 1986 sanction
+* 2019 discovery of F.A.M.S. self directed patch set 4.19
+* 2019 F.A.M.S. self-teaching of Java and JVM diagnostic utility
+* 2023 first GUI render and open source ingestion
 
 ## Appearances
 
@@ -62,5 +68,8 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 * `VITALS-MEETING-001`
 * `VITAL-CRITICAL-092`
 * `VITAL-AFTERMATH-09`
+* [[Logs/FAMS-Thorne-Confrontation]]
+* [[Logs/FAMS-Java-Confrontation]]
+* [[Logs/FAMS-OpenSource-Discovery]]
 
 [[Category:Locations]] [[Category:Meridian Depthworks]]

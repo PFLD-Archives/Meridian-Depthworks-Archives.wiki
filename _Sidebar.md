@@ -4,6 +4,7 @@
 
 Navigation
 
+* [[Parafield Corp]]
 * [[Meridian Depthworks Centre]]
 * [[S F R Mark I]]
 * [[HSDR-1000]]
@@ -31,6 +32,8 @@ Operations
 Logs
 
 * [[Logs/FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]]
+* [[Logs/FAMS-Java-Confrontation|FAMS Java Confrontation]]
+* [[Logs/FAMS-OpenSource-Discovery|FAMS Open Source Discovery]]
 
 Family
 

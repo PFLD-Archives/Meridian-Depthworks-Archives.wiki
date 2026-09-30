@@ -1,6 +1,6 @@
 # S.F.R. Mark I
 
-The **S.F.R. Mark I**, full name **Synthetic Fusion Reactor Mark I**, is an inertial confinement superstructure integrated into Meridian Depthworks bedrock. It provides approximately 80 percent of United Columbus power at peak.
+The **S.F.R. Mark I**, full name **Synthetic Fusion Reactor Mark I**, was an inertial confinement superstructure integrated into Meridian Depthworks bedrock. It provided approximately 80 percent of United Columbus power at peak before being decommissioned after the 1987 Thermal Runaway.
 
 | S.F.R. Mark I | |
 |---|---|
@@ -9,8 +9,8 @@ The **S.F.R. Mark I**, full name **Synthetic Fusion Reactor Mark I**, is an iner
 | **Operator** | Parafield Scientific Innovators, Reactor Operations |
 | **Core** | Hex Triad, 6x C-2500 lasers |
 | **Fuel** | Redacted series, 4 cells |
-| **Output** | 80 percent of United Columbus |
-| **Status** | Operational, disturbance escalates |
+| **Output** | 80 percent of United Columbus (at peak) |
+| **Status** | Decommissioned, closed following the 1987 Thermal Runaway |
 
 ## Design
 
@@ -62,13 +62,13 @@ Coolant flood risks thermal stall. Purge requires 90 second recharge. Five to si
 
 ## History
 
-1987 Thermal Runaway from failed primary scram reached STI 10.0 with golden glow. Saved only by synchronized ejection. Proof that scram failure can escalate fully and that ejection timing is decisive.
+1987 Thermal Runaway from failed primary scram reached STI 10.0 with golden glow. Saved only by synchronized ejection. Proof that scram failure can escalate fully and that ejection timing is decisive. The incident led directly to decommissioning: Mark I never returned to service, and the facility entered a long closure ending in 2018.
 
 Later analysis by F.A.M.S. in 2018 and 2019 disputed the mechanical failure verdict. After fourteen months parsing 87 logs he concluded the true cause was thread starvation during peak telemetry spikes compounded by human response delay, motivating his self-directed sub node architecture. See [[Characters/Systems/FAMS]].
 
 ## Successor
 
-The **Mark II Synthetic Fusion Reactor** is the later generation core operating by 2019, running on F.A.M.S.'s multi node architecture at 18 percent below design spec thermal load.
+The **Mark II Synthetic Fusion Reactor** replaced Mark I and is the current core, operating by 2019 on F.A.M.S.'s multi node architecture at 18 percent below design spec thermal load.
 
 ## Appearances
 

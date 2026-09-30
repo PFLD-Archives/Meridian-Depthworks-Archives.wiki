@@ -1,18 +1,27 @@
 # Batista Nigel Cakewalk
 
-**Batista Nigel Cakewalk** (also filed as **B. N. Cakewalk** or **Batista**) is the CEO of Parafield Corp, Prime Minister of United Columbus, architect of the S.F.R. program, and covert project lead of the Vitals Initiative.
+**Batista Nigel Cakewalk** (born **Theodore Needlemouse**, also filed as **B. N. Cakewalk** or **Batista**) is the CEO of Parafield Corp, Prime Minister of United Columbus, architect of the S.F.R. program, and covert project lead of the Vitals Initiative.
 
 | Batista Nigel Cakewalk | |
 |---|---|
-| **Full name** | Batista Nigel Cakewalk |
+| **Full name** | Batista Nigel Cakewalk (born Theodore Needlemouse) |
 | **Affiliation** | Parafield Corp, Parafield Scientific Innovators, United Columbus Parliament |
 | **Occupation** | CEO, Prime Minister, Project Synthetic lead, Vitals lead |
 | **Location** | Meridian Depthworks Centre, Sector C / Sector D |
 | **Family** | Pablo Cakewalk (brother), Leo Cakewalk (son) |
+| **Education** | PhD High-Energy Nuclear Physics, PhD Systems Engineering, PhD Synthetic Biology and Genetic Engineering, International Columbus University |
 | **Status** | Active |
 | **First appearance** | `VITALS-INITIATIVE` |
 
 ## Biography
+
+### Early life and name change
+
+Born Theodore Needlemouse, he legally changed his surname to Cakewalk in the 1970s. Associates who had known him as Nigel continued using the name, so he formally adopted Nigel as his middle name rather than correct them.
+
+### Education
+
+Holds three doctorates from International Columbus University: High-Energy Nuclear Physics, Systems Engineering, and Synthetic Biology with Genetic Engineering. The combination underpins his later authority across reactor design, facility systems, and soul synthesis.
 
 ### Reactor leadership
 
@@ -52,7 +61,9 @@ Precise and procedural in reactor contexts. Exhausted and self questioning in pr
 
 ## Trivia
 
+* Born Theodore Needlemouse. Legally changed his surname in the 1970s and adopted Nigel as a middle name after associates kept using it.
 * Writes the name Leo on masking tape and affixes it to the Vesta container as a formal naming act.
 * Hums a Columbus folk song learned from his father while observing the container.
+* Holds a Sun Certified Java Programmer credential from the 90s, rediscovered by F.A.M.S. in 2019 and cited as validation of his JVM work.
 
 [[Category:Characters]] [[Category:Executive]] [[Category:Cakewalk Family]]
