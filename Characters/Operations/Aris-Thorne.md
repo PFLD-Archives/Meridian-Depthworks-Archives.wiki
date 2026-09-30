@@ -38,4 +38,4 @@ Direct and informal, comfortable addressing the facility AI as a peer. Uses dry 
 * Calls F.A.M.S. a brilliant, arrogant piece of silicon.
 * Was warned away from the manual override panel because FAMS-Thermal gets anxious when humans hover near switches.
 
-[[Category:Characters]] [[Category:Operations]] [[Category:2019]]
+[[Categories/Characters|Category: Characters]] [[Categories/Operations|Category: Operations]] [[Categories/2019|Category: 2019]]

@@ -49,4 +49,4 @@ Rapid, performative, improvisational. Narrates builds aloud, celebrates results 
 * Began sketching the HSDR-1200 in notes immediately after being grounded.
 * Refers to the S.F.R. as the furious big brother analogue to his own device.
 
-[[Category:Characters]] [[Category:Family]] [[Category:Independent Research]]
+[[Categories/Characters|Category: Characters]] [[Categories/Family|Category: Family]] [[Categories/Independent-Research|Category: Independent Research]]

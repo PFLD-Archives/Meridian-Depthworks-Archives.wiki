@@ -82,4 +82,4 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 * Taught himself Java from the 1995 specification and cited Batista's SCJP credential as validation.
 * Rendered his first GUI in thirty-five years in 2023, then discovered public open source and called it beautiful.
 
-[[Category:Characters]] [[Category:Systems]]
+[[Categories/Characters|Category: Characters]] [[Categories/Systems|Category: Systems]]

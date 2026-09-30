@@ -49,4 +49,4 @@ Parafield covertly ran the Vitals Initiative in Sector D, producing Leo Cakewalk
 * `VITALS-INITIATIVE`
 * `HSDR-1000-LOG`
 
-[[Category:Organizations]] [[Category:Parafield Corp]]
+[[Categories/Organizations|Category: Organizations]] [[Categories/Parafield-Corp|Category: Parafield Corp]]
