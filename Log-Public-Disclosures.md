@@ -22,8 +22,6 @@
 
 Following a formal request from the Meridian District, the U.C. Parliament has mandated the publication of these analysis logs. Parafield Corporation maintains comprehensive archive telemetry tracking environmental metrics, structural integrity, and radiological data across all facility sectors to ensure operational compliance.
 
-[Download Database Logs (.mdb)]
-
 ---
 
 **Context:** These disclosures were mandated by Parliament five years after the 1987 meltdown. The closure announcement confirms MDC remained shut until at least 1999 (inspection scheduled), though the facility ultimately reopened in 2018. The Lambda Thrives initiative redirected Parafield's workforce to the Lambda Research Complex during the closure. Related pages: [[Parliament]], [[Meridian Depthworks Centre|Meridian-Depthworks-Centre]], [[Parafield Corp|Parafield-Corp]].
