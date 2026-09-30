@@ -17,7 +17,7 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 | **Facility** | [[Meridian Depthworks Centre]] |
 | **Technology** | [[S F R Mark I]], [[HSDR-1000]] |
 | **Project** | [[Vitals Initiative]] |
-| **People** | [[Key Figures]], [[Characters]] |
+| **People** | [[Key Figures]], [[Character-Index]] |
 | **Chronology** | [[Timeline]] |
 
 ## Characters by group

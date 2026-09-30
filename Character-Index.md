@@ -1,4 +1,4 @@
-# Characters
+# Character Index
 
 Index of dramatis personae with group affiliation and primary archive source.
 
