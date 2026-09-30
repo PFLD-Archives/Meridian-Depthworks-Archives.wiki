@@ -8,4 +8,4 @@
 * [[Characters/Operations/Aris-Thorne|Aris Thorne]]
 * [[Characters/Operations/Ruby-Roberson|Ruby Roberson]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

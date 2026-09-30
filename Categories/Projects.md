@@ -4,4 +4,4 @@
 
 * [[Vitals-Initiative|Vitals Initiative]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

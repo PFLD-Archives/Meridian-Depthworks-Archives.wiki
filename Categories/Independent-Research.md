@@ -4,4 +4,4 @@
 
 * [[Characters/Family/Pablo-Cakewalk|Pablo Cakewalk]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

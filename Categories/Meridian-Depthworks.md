@@ -6,4 +6,4 @@ Pages related to the Meridian Depthworks Centre facility.
 
 * [[Meridian-Depthworks-Centre|Meridian Depthworks Centre]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

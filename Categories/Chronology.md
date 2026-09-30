@@ -4,4 +4,4 @@
 
 * [[Timeline|Timeline]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

@@ -4,4 +4,4 @@
 
 * [[Characters/Systems/FAMS|FAMS]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

@@ -5,4 +5,4 @@
 * [[Characters/Family/Pablo-Cakewalk|Pablo Cakewalk]]
 * [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

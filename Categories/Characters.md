@@ -15,4 +15,4 @@
 * [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]]
 * [[Characters/Systems/FAMS|FAMS]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]

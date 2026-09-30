@@ -4,4 +4,4 @@
 
 * [[Characters/Executive/High-Chancellor|High Chancellor]]
 
-[[Categories|All categories]]
+[[Category-Hub|All categories]]
