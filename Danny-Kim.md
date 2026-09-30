@@ -10,7 +10,7 @@
 | **Location** | Sector A |
 | **Education** | Associate's in Electromechanical Technology, Meridian Technical Institute |
 | **Status** | Active (as of 1987) |
-| **First appearance** | `LOGS/1987/06-19/PSI-MEET-1987-0619.md` (referenced) |
+| **First appearance** | `1987/06-19/PSI-MEET-1987-0619.md` (referenced) |
 
 ## Biography
 
@@ -24,13 +24,13 @@ Loud, funny, first to turn a slow shift into a show. Means no harm and causes pl
 
 ## Relationships
 
-* [[Joey Park|Characters/Operations/Joey-Park]] — Reenactment partner
-* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Unwitting inspiration
-* [[David Robertson|Characters/Operations/David-Robertson]] — Senior scientist, relayed the story upward
+* [[Joey Park|Joey-Park]] — Reenactment partner
+* [[Clyde Harry|Clyde-Harry]] — Unwitting inspiration
+* [[David Robertson|David-Robertson]] — Senior scientist, relayed the story upward
 
 ## Appearances
 
-* `LOGS/1987/06-19/PSI-MEET-1987-0619.md` (referenced, in main repo)
+* `1987/06-19/PSI-MEET-1987-0619.md` (referenced, in main repo)
 
 ## Trivia
 

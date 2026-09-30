@@ -10,7 +10,7 @@
 | **Location** | Sector B, control desk |
 | **Education** | Associate's in Communications, Northminster Community College |
 | **Status** | Active (as of 1987) |
-| **First appearance** | `LOGS/1987/06-15/PSI-SEC-1987-0615.md` (voice only) |
+| **First appearance** | `1987/06-15/PSI-SEC-1987-0615.md` (voice only) |
 
 ## Biography
 
@@ -22,7 +22,7 @@ Calm dispatcher with a professional radio voice that completely deserts her when
 
 ## Appearances
 
-* `LOGS/1987/06-15/PSI-SEC-1987-0615.md` (in main repo, voice only)
+* `1987/06-15/PSI-SEC-1987-0615.md` (in main repo, voice only)
 
 ## Trivia
 

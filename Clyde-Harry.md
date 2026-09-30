@@ -11,7 +11,7 @@
 | **Location** | Meridian Depthworks Centre |
 | **Education** | Bachelors in Physics, Masters in Nuclear Engineering, International Columbus University |
 | **Status** | Deceased, car accident (2024) |
-| **First appearance** | `LOGS/1987/06-15/PSI-SEC-1987-0615.md` |
+| **First appearance** | `1987/06-15/PSI-SEC-1987-0615.md` |
 
 ## Biography
 
@@ -27,19 +27,19 @@ Shy, quiet, lets his work speak for itself. Not one for small talk or workplace 
 
 ## Relationships
 
-* [[David Robertson|Characters/Operations/David-Robertson]] — Close friend, bonded over quiet competence
-* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Site Director
+* [[David Robertson|David-Robertson]] — Close friend, bonded over quiet competence
+* [[Randi Mathias|Randi-Mathias]] — Site Director
 
 ## Appearances
 
-* `LOGS/1987/06-15/PSI-SEC-1987-0615.md` (in main repo)
-* `LOGS/1987/06-18/PSI-MEET-1987-0618.md` (in main repo)
+* `1987/06-15/PSI-SEC-1987-0615.md` (in main repo)
+* `1987/06-18/PSI-MEET-1987-0618.md` (in main repo)
 
 ## Trivia
 
 * Spent most of his time as a simple scientist despite having partial R:O duties.
 * Died six years after the facility reopened.
-* Caught wearing a maid outfit in Meridian during 1987. See `LOGS/1987/06-15/PSI-SEC-1987-0615.md` (in main repo).
-* Called into Batista's office three days later. No disciplinary action, allowed to keep the outfit. See `LOGS/1987/06-18/PSI-MEET-1987-0618.md` (in main repo).
+* Caught wearing a maid outfit in Meridian during 1987. See `1987/06-15/PSI-SEC-1987-0615.md` (in main repo).
+* Called into Batista's office three days later. No disciplinary action, allowed to keep the outfit. See `1987/06-18/PSI-MEET-1987-0618.md` (in main repo).
 
 [[Cat-Characters]] [[Cat-Operations]]

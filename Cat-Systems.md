@@ -2,6 +2,6 @@
 
 ## Pages
 
-* [[FAMS|Characters/Systems/FAMS]]
+* [[FAMS|FAMS]]
 
 [[All categories|Cat-Hub]]

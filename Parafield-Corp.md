@@ -8,7 +8,7 @@
 | **Type** | Private research corporation |
 | **Founded** | 1936 |
 | **Headquarters** | Meridian, Northminster |
-| **CEO** | [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] |
+| **CEO** | [[Batista Cakewalk|Batista-Cakewalk]] |
 | **Subsidiaries** | [[Meridian Depthworks Centre]] |
 | **Status** | Active |
 
@@ -26,7 +26,7 @@ Parafield established the **Meridian Scientific Centre** on the Northminster sal
 
 ### Closure and Lambda Thrives (1992)
 
-Following the 1987 Thermal Runaway and subsequent facility closure, Parliament mandated public disclosure of radiation logs in 1992. The Meridian District formally requested the data under public transparency law. Parafield complied, publishing analysis logs covering all facility sectors. The same year, Parliament redirected Parafield's attention to the **Lambda Research Complex (L.F.C.)**, moving most of the M.D.C. workforce to Southwestern where the Lambda Research Complex resides. This Lambda Thrives initiative kept Parafield's scientific talent productive while the M.D.C. underwent decontamination. Source: `LOGS/1992/03-14/Log-Public-Disclosures.md`.
+Following the 1987 Thermal Runaway and subsequent facility closure, Parliament mandated public disclosure of radiation logs in 1992. The Meridian District formally requested the data under public transparency law. Parafield complied, publishing analysis logs covering all facility sectors. The same year, Parliament redirected Parafield's attention to the **Lambda Research Complex (L.F.C.)**, moving most of the M.D.C. workforce to Southwestern where the Lambda Research Complex resides. This Lambda Thrives initiative kept Parafield's scientific talent productive while the M.D.C. underwent decontamination. Source: `1992/03-14/Log-Public-Disclosures.md`.
 
 ### Reactor era
 
@@ -41,7 +41,7 @@ Parafield covertly ran the Vitals Initiative in Sector D, producing Leo Cakewalk
 * **Reactor Operations** — S.F.R. Mark I and Mark II cores, C-2500 Catalyzer doctrine
 * **Sector D research** — Vitals Initiative, soul synthesis
 * **Independent research** — Unauthorized builds such as the HSDR-1000
-* **Facility systems** — [[FAMS|Characters/Systems/FAMS]] and Central Mainframe
+* **Facility systems** — [[FAMS|FAMS]] and Central Mainframe
 
 ## Appearances
 

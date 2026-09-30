@@ -10,7 +10,7 @@
 | **Location** | Sector B |
 | **Education** | Bachelors in Electrical Engineering, Masters in Control Systems, Meridian Technical Institute |
 | **Status** | Critical (1987), fate unrecorded |
-| **First appearance** | `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` |
+| **First appearance** | `1987/10-18/Log-MDC-Meltdown-News.md` |
 
 ## Biography
 
@@ -26,12 +26,12 @@ Meticulous to the point of superstition about calibration rituals. Quiet in meet
 
 ## Relationships
 
-* [[Daniel Okafor|Characters/Operations/Daniel-Okafor]] — Fellow ejection team member
-* [[Grace Moreau|Characters/Operations/Grace-Moreau]] — Fellow ejection team member
-* [[Ana Kovac|Characters/Operations/Ana-Kovac]] — Fellow ejection team member
+* [[Daniel Okafor|Daniel-Okafor]] — Fellow ejection team member
+* [[Grace Moreau|Grace-Moreau]] — Fellow ejection team member
+* [[Ana Kovac|Ana-Kovac]] — Fellow ejection team member
 
 ## Appearances
 
-* `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
+* `1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
 
 [[Cat-Characters]] [[Cat-Operations]]

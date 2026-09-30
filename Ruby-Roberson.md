@@ -10,7 +10,7 @@
 | **Location** | Meridian Depthworks Centre |
 | **Family** | David Robertson (fiancé) |
 | **Status** | Active |
-| **First appearance** | Referenced in [[David Robertson|Characters/Operations/David-Robertson]] profile |
+| **First appearance** | Referenced in [[David Robertson|David-Robertson]] profile |
 
 ## Biography
 
@@ -18,11 +18,11 @@ Ruby Roberson works at the Meridian Depthworks facility as a supervisor. She is 
 
 ## Relationships
 
-* [[David Robertson|Characters/Operations/David-Robertson]] — Fiancé and supervisee
+* [[David Robertson|David-Robertson]] — Fiancé and supervisee
 
 ## Appearances
 
-* Referenced in [[David Robertson|Characters/Operations/David-Robertson]] profile
+* Referenced in [[David Robertson|David-Robertson]] profile
 
 ## Trivia
 

@@ -10,7 +10,7 @@
 | **Location** | Sector B |
 | **Education** | Bachelors in Mechanical Engineering, Masters in Nuclear Plant Operations, International Columbus University |
 | **Status** | Critical (1987), fate unrecorded |
-| **First appearance** | `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` |
+| **First appearance** | `1987/10-18/Log-MDC-Meltdown-News.md` |
 
 ## Biography
 
@@ -26,13 +26,13 @@ Calm under pressure by all accounts. Ran drills the way he ran emergencies: coun
 
 ## Relationships
 
-* [[Grace Moreau|Characters/Operations/Grace-Moreau]] — Fellow ejection team member
-* [[Tom Beckett|Characters/Operations/Tom-Beckett]] — Fellow ejection team member
-* [[Ana Kovac|Characters/Operations/Ana-Kovac]] — Fellow ejection team member
+* [[Grace Moreau|Grace-Moreau]] — Fellow ejection team member
+* [[Tom Beckett|Tom-Beckett]] — Fellow ejection team member
+* [[Ana Kovac|Ana-Kovac]] — Fellow ejection team member
 
 ## Appearances
 
-* `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
+* `1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
 
 ## Trivia
 

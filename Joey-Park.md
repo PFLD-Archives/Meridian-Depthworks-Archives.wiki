@@ -10,7 +10,7 @@
 | **Location** | Sector A |
 | **Education** | Associate's in HVAC Systems, Meridian Technical Institute |
 | **Status** | Active (as of 1987) |
-| **First appearance** | `LOGS/1987/06-19/PSI-MEET-1987-0619.md` (referenced) |
+| **First appearance** | `1987/06-19/PSI-MEET-1987-0619.md` (referenced) |
 
 ## Biography
 
@@ -24,13 +24,13 @@ Quick, theatrical, impossible to keep a straight face around. The Robertson to K
 
 ## Relationships
 
-* [[Danny Kim|Characters/Operations/Danny-Kim]] — Reenactment partner
-* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Unwitting inspiration
-* [[David Robertson|Characters/Operations/David-Robertson]] — Played him in the reenactment, to mixed reviews
+* [[Danny Kim|Danny-Kim]] — Reenactment partner
+* [[Clyde Harry|Clyde-Harry]] — Unwitting inspiration
+* [[David Robertson|David-Robertson]] — Played him in the reenactment, to mixed reviews
 
 ## Appearances
 
-* `LOGS/1987/06-19/PSI-MEET-1987-0619.md` (referenced, in main repo)
+* `1987/06-19/PSI-MEET-1987-0619.md` (referenced, in main repo)
 
 ## Trivia
 

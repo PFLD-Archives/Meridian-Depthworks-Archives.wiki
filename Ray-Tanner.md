@@ -10,7 +10,7 @@
 | **Location** | Sector B |
 | **Education** | Associate's in Security Administration, Parafield in-house P.S.O academy |
 | **Status** | Active (as of 1987) |
-| **First appearance** | `LOGS/1987/06-15/PSI-SEC-1987-0615.md` |
+| **First appearance** | `1987/06-15/PSI-SEC-1987-0615.md` |
 
 ## Biography
 
@@ -24,13 +24,13 @@ Professional under pressure, barely. Follows protocol on the radio while visibly
 
 ## Relationships
 
-* [[David Robertson|Characters/Operations/David-Robertson]] — Senior scientist who took charge of the scene
-* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Incident subject
-* [[Patrick Anderson|Characters/Operations/Patrick-Anderson]] — Present at the scene, elbowed mid laugh
+* [[David Robertson|David-Robertson]] — Senior scientist who took charge of the scene
+* [[Clyde Harry|Clyde-Harry]] — Incident subject
+* [[Patrick Anderson|Patrick-Anderson]] — Present at the scene, elbowed mid laugh
 
 ## Appearances
 
-* `LOGS/1987/06-15/PSI-SEC-1987-0615.md` (in main repo)
+* `1987/06-15/PSI-SEC-1987-0615.md` (in main repo)
 
 ## Trivia
 

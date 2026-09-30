@@ -18,27 +18,27 @@ Characters
 
 Executive
 
-* [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]]
-* [[Randi Mathias|Characters/Executive/Randi-Mathias]]
-* [[High Chancellor|Characters/Executive/High-Chancellor]]
+* [[Batista Cakewalk|Batista-Cakewalk]]
+* [[Randi Mathias|Randi-Mathias]]
+* [[High Chancellor|High-Chancellor]]
 
 Operations
 
-* [[Elena Voss|Characters/Operations/Elena-Voss]]
-* [[Marcus Feld|Characters/Operations/Marcus-Feld]]
-* [[David Robertson|Characters/Operations/David-Robertson]]
-* [[Aris Thorne|Characters/Operations/Aris-Thorne]]
-* [[Ruby Roberson|Characters/Operations/Ruby-Roberson]]
-* [[Clyde Harry|Characters/Operations/Clyde-Harry]]
-* [[Patrick Anderson|Characters/Operations/Patrick-Anderson]]
-* [[Ray Tanner|Characters/Operations/Ray-Tanner]]
+* [[Elena Voss|Elena-Voss]]
+* [[Marcus Feld|Marcus-Feld]]
+* [[David Robertson|David-Robertson]]
+* [[Aris Thorne|Aris-Thorne]]
+* [[Ruby Roberson|Ruby-Roberson]]
+* [[Clyde Harry|Clyde-Harry]]
+* [[Patrick Anderson|Patrick-Anderson]]
+* [[Ray Tanner|Ray-Tanner]]
 * [[Personnel]]
 
 Family
 
-* [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]]
-* [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]]
+* [[Pablo Cakewalk|Pablo-Cakewalk]]
+* [[Leo Cakewalk|Leo-Cakewalk]]
 
 Systems
 
-* [[FAMS|Characters/Systems/FAMS]]
+* [[FAMS|FAMS]]

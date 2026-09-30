@@ -2,7 +2,7 @@
 
 ## Pages
 
-* [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]]
-* [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]]
+* [[Pablo Cakewalk|Pablo-Cakewalk]]
+* [[Leo Cakewalk|Leo-Cakewalk]]
 
 [[All categories|Cat-Hub]]
