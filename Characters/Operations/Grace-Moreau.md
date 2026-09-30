@@ -1,0 +1,30 @@
+# Grace Moreau
+
+**Grace Moreau** was a Reactor Operations engineer at Meridian Depthworks Centre and one of the four personnel who manually ejected the S.F.R. fuel cells during the 1987 Thermal Runaway.
+
+| Grace Moreau | |
+|---|---|
+| **Full name** | Grace Moreau |
+| **Affiliation** | Parafield Scientific Innovators, Reactor Operations |
+| **Occupation** | R:O engineer, fuel systems |
+| **Location** | Sector B |
+| **Status** | Critical (1987), fate unrecorded |
+| **First appearance** | `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` |
+
+## Biography
+
+Moreau was on shift in Sector B when the primary SCRAM failed and the thermal index climbed toward 10.0. She joined the four person ejection team that manually released all four fuel cells into the borated pit within the synchronization window, stalling the reactor.
+
+She was transported to the hospital in extremely critical condition. No further records have been recovered.
+
+## Relationships
+
+* [[Daniel Okafor|Daniel-Okafor]] — Fellow ejection team member
+* [[Tom Beckett|Tom-Beckett]] — Fellow ejection team member
+* [[Ana Kovac|Ana-Kovac]] — Fellow ejection team member
+
+## Appearances
+
+* `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
+
+[[Cat-Characters]] [[Cat-Operations]]

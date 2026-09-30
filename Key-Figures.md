@@ -11,7 +11,10 @@ This page is the quick roster. Solo profiles live in the Characters folder with 
 * [[David Robertson|David-Robertson]] Senior scientist (1966 to 2055), calibration to childcare, R:O supervisor
 * [[Aris Thorne|Aris-Thorne]] Computer engineer, discovered patch set 4.19 in 2019
 * [[Ruby Roberson|Ruby-Roberson]] Supervisor, engaged to David Robertson
-* [[Clyde Harry|Clyde-Harry]] Shy scientist (1972 to 2003), David's close friend
+* [[Daniel Okafor|Daniel-Okafor]], [[Grace Moreau|Grace-Moreau]], [[Tom Beckett|Tom-Beckett]], [[Ana Kovac|Ana-Kovac]] — The four who ejected the cells in 1987
+* [[Danny Kim|Danny-Kim]], [[Joey Park|Joey-Park]] — Mess hall reenactors of the maid incident
+* Full employee list: [[Personnel]]
+* [[Clyde Harry|Clyde-Harry]] Shy scientist (1972 to 2024), David's close friend
 * [[Patrick Anderson|Patrick-Anderson]] P.S.O personnel (1968 to 2019), murdered
 * [[Leo Cakewalk|Leo-Cakewalk]] Sole Vitals survivor, citizen and heir
 * [[High Chancellor|High-Chancellor]] Voice of Parliament sanction
