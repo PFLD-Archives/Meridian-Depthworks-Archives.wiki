@@ -11,6 +11,8 @@ Chronology of dated references with placement for undated technical doctrine.
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
 | April 14 1986 | Parliament sanction, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
 | 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
+| June 15 1987 | Clyde Harry caught in maid outfit in Sector B break room | `LOGS/1987/06-15/PSI-SEC-1987-0615.md` (in main repo) |
+| June 18 1987 | Batista meets Clyde, no disciplinary action, outfit kept | `LOGS/1987/06-18/PSI-MEET-1987-0618.md` (in main repo) |
 | Post 87, undated | HSDR demonstration, eleven second fire, HSDR-INC-001, teardown ordered | `HSDR-DEMO-TRANSCRIPT` |
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
 | 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | `LOGS/1992/03-14/Log-Public-Disclosures.md` |

@@ -14,5 +14,8 @@
 * [[Pablo Cakewalk|Pablo-Cakewalk]]
 * [[Leo Cakewalk|Leo-Cakewalk]]
 * [[FAMS|FAMS]]
+* [[Clyde Harry|Clyde-Harry]]
+* [[Patrick Anderson|Patrick-Anderson]]
+* [[Ray Tanner|Ray-Tanner]]
 
 [[All categories|Cat-Hub]]

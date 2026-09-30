@@ -31,6 +31,7 @@ Operations
 * [[Ruby Roberson|Ruby-Roberson]]
 * [[Clyde Harry|Clyde-Harry]]
 * [[Patrick Anderson|Patrick-Anderson]]
+* [[Ray Tanner|Ray-Tanner]]
 
 Family
 
