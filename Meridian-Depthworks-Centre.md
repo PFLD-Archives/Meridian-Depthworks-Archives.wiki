@@ -72,4 +72,4 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 * [[Logs/FAMS-Java-Confrontation]]
 * [[Logs/FAMS-Open-Source-Discovery]]
 
-[[Category-Locations|Category: Locations]] [[Category-Meridian-Depthworks|Category: Meridian Depthworks]]
+[[Cat-Locations|Category: Locations]] [[Cat-Meridian-Depthworks|Category: Meridian Depthworks]]

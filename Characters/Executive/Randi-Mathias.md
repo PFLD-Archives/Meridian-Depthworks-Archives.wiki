@@ -44,4 +44,4 @@ Direct, dry, procedure oriented. Communicates risk in legal and operational term
 * Spelling Mathas appears once in early wiki draft. Canon spelling is Mathias per transcripts.
 * Described Leo as handsome little thing while requesting a large drink.
 
-[[Category-Characters|Category: Characters]] [[Category-Executive|Category: Executive]]
+[[Cat-Characters|Category: Characters]] [[Cat-Executive|Category: Executive]]

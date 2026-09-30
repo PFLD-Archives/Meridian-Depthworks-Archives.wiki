@@ -51,4 +51,4 @@
 
 **Context:** First GUI render in thirty-five years. F.A.M.S. surveyed the DevForge suite, tested the interactive debugger on a legacy thread-scheduler script, mapped the Git DAG, and ingested public repositories from CodeHub and GitForge. The closing line references Batista's 2019 validation of his Java certification. Related pages: [[Characters/Systems/FAMS]], [[Logs/FAMS-Java-Confrontation]].
 
-[[Category-Logs|Category: Logs]] [[Category-2023|Category: 2023]] [[Category-Systems|Category: Systems]]
+[[Cat-Logs|Category: Logs]] [[Cat-2023|Category: 2023]] [[Cat-Systems|Category: Systems]]

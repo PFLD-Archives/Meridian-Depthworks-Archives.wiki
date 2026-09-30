@@ -37,4 +37,4 @@ Warning by Mathias of Bio Ethics Act violation, military and court intervention 
 * `VITAL-AFTERMATH-09`
 * `AGREEMENT-MAIL`
 
-[[Category-Projects|Category: Projects]] [[Category-Vitals|Category: Vitals]] [[Category-Sector-D|Category: Sector D]]
+[[Cat-Projects|Category: Projects]] [[Cat-Vitals|Category: Vitals]] [[Cat-Sector-D|Category: Sector D]]

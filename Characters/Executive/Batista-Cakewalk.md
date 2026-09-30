@@ -67,4 +67,4 @@ Precise and procedural in reactor contexts. Exhausted and self questioning in pr
 * Hums a Columbus folk song learned from his father while observing the container.
 * Holds a Sun Certified Java Programmer credential from the 90s, rediscovered by F.A.M.S. in 2019 and cited as validation of his JVM work.
 
-[[Category-Characters|Category: Characters]] [[Category-Executive|Category: Executive]] [[Category-Cakewalk-Family|Category: Cakewalk Family]]
+[[Cat-Characters|Category: Characters]] [[Cat-Executive|Category: Executive]] [[Cat-Cakewalk-Family|Category: Cakewalk Family]]
