@@ -2,6 +2,6 @@
 
 ## Pages
 
-* [[Parafield-Corp|Parafield Corp]]
+* [[Parafield Corp|Parafield-Corp]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

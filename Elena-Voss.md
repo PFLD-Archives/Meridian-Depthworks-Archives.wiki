@@ -23,9 +23,9 @@ Observant, blunt, evidence driven. Asks sourcing and mechanism questions first. 
 
 ## Relationships
 
-* [[Marcus-Feld|Marcus Feld]] — Analysis partner
-* [[Batista-Cakewalk|Batista Cakewalk]] — Tasking authority
-* [[Pablo-Cakewalk|Pablo Cakewalk]] — Builder under review
+* [[Marcus Feld|Marcus-Feld]] — Analysis partner
+* [[Batista Cakewalk|Batista-Cakewalk]] — Tasking authority
+* [[Pablo Cakewalk|Pablo-Cakewalk]] — Builder under review
 
 ## Appearances
 
@@ -35,4 +35,4 @@ Observant, blunt, evidence driven. Asks sourcing and mechanism questions first. 
 
 * Described the HSDR device as among the most reckless outputs of unauthorized research while confirming it functioned.
 
-[[Cat-Characters|Category Characters]] [[Cat-Operations|Category Operations]]
+[[Category Characters|Cat-Characters]] [[Category Operations|Cat-Operations]]

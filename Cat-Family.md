@@ -2,7 +2,7 @@
 
 ## Pages
 
-* [[Pablo-Cakewalk|Pablo Cakewalk]]
-* [[Leo-Cakewalk|Leo Cakewalk]]
+* [[Pablo Cakewalk|Pablo-Cakewalk]]
+* [[Leo Cakewalk|Leo-Cakewalk]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

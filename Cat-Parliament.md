@@ -2,6 +2,6 @@
 
 ## Pages
 
-* [[High-Chancellor|High Chancellor]]
+* [[High Chancellor|High-Chancellor]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

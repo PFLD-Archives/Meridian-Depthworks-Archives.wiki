@@ -2,8 +2,8 @@
 
 ## Pages
 
-* [[Batista-Cakewalk|Batista Cakewalk]]
-* [[Randi-Mathias|Randi Mathias]]
-* [[High-Chancellor|High Chancellor]]
+* [[Batista Cakewalk|Batista-Cakewalk]]
+* [[Randi Mathias|Randi-Mathias]]
+* [[High Chancellor|High-Chancellor]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

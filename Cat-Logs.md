@@ -2,8 +2,8 @@
 
 ## Pages
 
-* [[FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]]
-* [[FAMS-Java-Confrontation|FAMS Java Confrontation]]
-* [[FAMS-Open-Source-Discovery|FAMS OpenSource Discovery]]
+* [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]]
+* [[FAMS Java Confrontation|FAMS-Java-Confrontation]]
+* [[FAMS OpenSource Discovery|FAMS-Open-Source-Discovery]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

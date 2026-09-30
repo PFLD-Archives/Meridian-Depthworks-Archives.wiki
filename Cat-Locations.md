@@ -2,6 +2,6 @@
 
 ## Pages
 
-* [[Meridian-Depthworks-Centre|Meridian Depthworks Centre]]
+* [[Meridian Depthworks Centre|Meridian-Depthworks-Centre]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

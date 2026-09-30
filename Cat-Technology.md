@@ -2,7 +2,7 @@
 
 ## Pages
 
-* [[S-F-R-Mark-I|S F R Mark I]]
-* [[HSDR-1000|HSDR 1000]]
+* [[S F R Mark I|S-F-R-Mark-I]]
+* [[HSDR 1000|HSDR-1000]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

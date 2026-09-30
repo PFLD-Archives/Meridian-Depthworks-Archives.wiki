@@ -2,6 +2,6 @@
 
 ## Pages
 
-* [[Vitals-Initiative|Vitals Initiative]]
+* [[Vitals Initiative|Vitals-Initiative]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

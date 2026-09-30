@@ -2,7 +2,7 @@
 
 ## Pages
 
-* [[Vitals-Initiative|Vitals Initiative]]
-* [[Leo-Cakewalk|Leo Cakewalk]]
+* [[Vitals Initiative|Vitals-Initiative]]
+* [[Leo Cakewalk|Leo-Cakewalk]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

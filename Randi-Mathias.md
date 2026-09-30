@@ -27,9 +27,9 @@ Direct, dry, procedure oriented. Communicates risk in legal and operational term
 
 ## Relationships
 
-* [[Batista-Cakewalk|Batista Cakewalk]] — Commander and friend
-* [[David-Robertson|David Robertson]] — Peer in Vitals inner circle
-* [[Leo-Cakewalk|Leo Cakewalk]] — Protectee
+* [[Batista Cakewalk|Batista-Cakewalk]] — Commander and friend
+* [[David Robertson|David-Robertson]] — Peer in Vitals inner circle
+* [[Leo Cakewalk|Leo-Cakewalk]] — Protectee
 * [[FAMS|FAMS]] — Operational partner
 
 ## Appearances
@@ -44,4 +44,4 @@ Direct, dry, procedure oriented. Communicates risk in legal and operational term
 * Spelling Mathas appears once in early wiki draft. Canon spelling is Mathias per transcripts.
 * Described Leo as handsome little thing while requesting a large drink.
 
-[[Cat-Characters|Category Characters]] [[Cat-Executive|Category Executive]]
+[[Category Characters|Cat-Characters]] [[Category Executive|Cat-Executive]]

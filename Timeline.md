@@ -6,7 +6,7 @@ Chronology of dated references with placement for undated technical doctrine.
 |---|---|---|
 | 1936 | Parafield Corp founded as woodworking company, pivots to science after Northminster salt mine discovery | [[Parafield Corp]] |
 | 1950s | Meridian Scientific Centre renamed Meridian Depthworks Centre | [[Meridian Depthworks Centre]] |
-| 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Batista-Cakewalk|Batista Cakewalk]] |
+| 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Batista Cakewalk|Batista-Cakewalk]] |
 | 82 | Sector D collapse, wing decertified | `VITALS-MEETING-001` |
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
 | April 14 1986 | Parliament sanction, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
@@ -17,9 +17,9 @@ Chronology of dated references with placement for undated technical doctrine.
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[FAMS-Thorne-Confrontation]] (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[FAMS-Java-Confrontation]] (draft) |
 | November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[FAMS-Open-Source-Discovery]] (draft) |
-| 2055 | David Robertson dies of brain tumors | [[David-Robertson|David Robertson]] |
-| 2063 | Randi Mathias dies of heart complications | [[Randi-Mathias|Randi Mathias]] |
-| 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Pablo-Cakewalk|Pablo Cakewalk]] |
+| 2055 | David Robertson dies of brain tumors | [[David Robertson|David-Robertson]] |
+| 2063 | Randi Mathias dies of heart complications | [[Randi Mathias|Randi-Mathias]] |
+| 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Pablo Cakewalk|Pablo-Cakewalk]] |
 | Ongoing | C-2500 operations, SOP ignitions, Acheron readiness, override drills | `PSI-SOP-B-REAC`, `PSI-C2500-SPEC-68` |
 
 ## Notes
@@ -36,4 +36,4 @@ Chronology of dated references with placement for undated technical doctrine.
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
 * Return era: F.A.M.S. file, [[FAMS-Thorne-Confrontation]], [[FAMS-Java-Confrontation]], [[FAMS-Open-Source-Discovery]]
 
-[[Cat-Chronology|Category Chronology]]
+[[Category Chronology|Cat-Chronology]]

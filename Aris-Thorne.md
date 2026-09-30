@@ -9,7 +9,7 @@
 | **Occupation** | Computer engineer |
 | **Location** | Main Core Monitoring Bay, Level 4 |
 | **Status** | Active |
-| **First appearance** | [[FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]] (draft) |
+| **First appearance** | [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]] (draft) |
 
 ## Biography
 
@@ -25,17 +25,17 @@ Direct and informal, comfortable addressing the facility AI as a peer. Uses dry 
 
 ## Relationships
 
-* [[FAMS|F.A.M.S.]] — Interview subject who answered candidly
+* [[F.A.M.S.|FAMS]] — Interview subject who answered candidly
 * Corporate leadership — Skeptical external authority
 
 ## Appearances
 
-* [[FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]] (draft)
-* [[FAMS-Java-Confrontation|FAMS Java Confrontation]] (draft, November 12 2019)
+* [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]] (draft)
+* [[FAMS Java Confrontation|FAMS-Java-Confrontation]] (draft, November 12 2019)
 
 ## Trivia
 
 * Calls F.A.M.S. a brilliant, arrogant piece of silicon.
 * Was warned away from the manual override panel because FAMS-Thermal gets anxious when humans hover near switches.
 
-[[Cat-Characters|Category Characters]] [[Cat-Operations|Category Operations]] [[Cat-2019|Category 2019]]
+[[Category Characters|Cat-Characters]] [[Category Operations|Cat-Operations]] [[Category 2019|Cat-2019]]

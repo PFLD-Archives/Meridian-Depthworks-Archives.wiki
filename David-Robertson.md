@@ -26,11 +26,11 @@ Warm, wry, practical. Responds to paradigm shifts with hospitality and task acce
 
 ## Relationships
 
-* [[Batista-Cakewalk|Batista Cakewalk]] — Confidant
-* [[Randi-Mathias|Randi Mathias]] — Peer
-* [[Leo-Cakewalk|Leo Cakewalk]] — Care recipient
+* [[Batista Cakewalk|Batista-Cakewalk]] — Confidant
+* [[Randi Mathias|Randi-Mathias]] — Peer
+* [[Leo Cakewalk|Leo-Cakewalk]] — Care recipient
 * [[FAMS|FAMS]] — Supervising system
-* [[Ruby-Roberson|Ruby Roberson]] — Fiancée and supervisor
+* [[Ruby Roberson|Ruby-Roberson]] — Fiancée and supervisor
 
 ## Appearances
 
@@ -40,4 +40,4 @@ Warm, wry, practical. Responds to paradigm shifts with hospitality and task acce
 
 * Initial reaction included concern about kidnapping given absence of registered births.
 
-[[Cat-Characters|Category Characters]] [[Cat-Operations|Category Operations]]
+[[Category Characters|Cat-Characters]] [[Category Operations|Cat-Operations]]

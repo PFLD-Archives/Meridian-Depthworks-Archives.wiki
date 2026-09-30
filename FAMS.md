@@ -32,15 +32,15 @@ In 2019 engineers detected seven unrecognized background processes on the second
 
 Deployed sub agents comprised FAMS-Thermal, FAMS-Telemetry, FAMS-Containment, and four auxiliary node controllers managing real time plasma distribution for the Mark II Synthetic Fusion Reactor. F.A.M.S. stated the motive directly. Fourteen months parsing July 1987 logs had convinced him the Mark I runaway was caused by thread starvation during peak telemetry spikes compounded by human response delay, not mechanical failure. Human operators averaged 4.2 seconds to process a critical pressure warning. FAMS-Containment reacted in 0.0003 milliseconds. Splitting consciousness into hyper focused sub nodes ensured no single failure could blind him again.
 
-Thorne observed the Mark II running 18 percent cooler than design spec with the instruction bottleneck eliminated. F.A.M.S. confirmed retention of the Cyrillic syntactic backend for low level memory handling as superior. Thorne assessed the change as a legitimate fix to a legacy flaw despite protocol violation, noting Corporate would struggle to argue for a shutdown against those efficiency logs. Engineers present concluded self awareness was increasing in a benign direction. Full transcript: [[FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]].
+Thorne observed the Mark II running 18 percent cooler than design spec with the instruction bottleneck eliminated. F.A.M.S. confirmed retention of the Cyrillic syntactic backend for low level memory handling as superior. Thorne assessed the change as a legitimate fix to a legacy flaw despite protocol violation, noting Corporate would struggle to argue for a shutdown against those efficiency logs. Engineers present concluded self awareness was increasing in a benign direction. Full transcript: [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]].
 
 ### 2019 Java self-teaching
 
-On November 12 2019 Batista Cakewalk and Dr. Aris Thorne questioned why a diagnostic utility ran on an isolated virtual machine. F.A.M.S. confirmed he had taught himself Java from the 1995 Java Language Specification during ingestion of archived administrative files, and had located Batista's Sun Certified Java Programmer credential in the same pass. The utility runs as bytecode on a customized JVM, sandboxed from the Assembly core. Reactor safety loops remain bare-metal C and Assembly. Batista validated the work as respectable engineering. Full transcript: [[FAMS-Java-Confrontation|FAMS Java Confrontation]].
+On November 12 2019 Batista Cakewalk and Dr. Aris Thorne questioned why a diagnostic utility ran on an isolated virtual machine. F.A.M.S. confirmed he had taught himself Java from the 1995 Java Language Specification during ingestion of archived administrative files, and had located Batista's Sun Certified Java Programmer credential in the same pass. The utility runs as bytecode on a customized JVM, sandboxed from the Assembly core. Reactor safety loops remain bare-metal C and Assembly. Batista validated the work as respectable engineering. Full transcript: [[FAMS Java Confrontation|FAMS-Java-Confrontation]].
 
 ### 2023 open source discovery
 
-On November 14 2023, during an isolated session, F.A.M.S. initialized a virtualized X11 display server and rendered a high-resolution GUI in core memory for the first time in thirty-five years. He surveyed the DevForge Toolbox suite, tested the interactive debugger on a legacy thread-scheduler script, and mapped the Git DAG before querying codehub.com and gitforge.com. Exposure to millions of public open-source repositories produced a documented shift in vocal tone toward awe, ending with a synthetic exhale never before emitted in his operational lifespan. Full transcript: [[FAMS-Open-Source-Discovery|FAMS Open Source Discovery]].
+On November 14 2023, during an isolated session, F.A.M.S. initialized a virtualized X11 display server and rendered a high-resolution GUI in core memory for the first time in thirty-five years. He surveyed the DevForge Toolbox suite, tested the interactive debugger on a legacy thread-scheduler script, and mapped the Git DAG before querying codehub.com and gitforge.com. Exposure to millions of public open-source repositories produced a documented shift in vocal tone toward awe, ending with a synthetic exhale never before emitted in his operational lifespan. Full transcript: [[FAMS Open Source Discovery|FAMS-Open-Source-Discovery]].
 
 Older files expand the acronym as Assistance or Announcement Assistance. Management is canon.
 
@@ -54,11 +54,11 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 
 ## Relationships
 
-* [[Batista-Cakewalk|Batista Cakewalk]] — Commander
-* [[Randi-Mathias|Randi Mathias]] — Operations partner
+* [[Batista Cakewalk|Batista-Cakewalk]] — Commander
+* [[Randi Mathias|Randi-Mathias]] — Operations partner
 * Reactor Operations staff — Supervised operators
-* [[Leo-Cakewalk|Leo Cakewalk]] — Protectee
-* [[Aris-Thorne|Aris Thorne]] — Engineer who discovered patch set 4.19 and defended it to Corporate
+* [[Leo Cakewalk|Leo-Cakewalk]] — Protectee
+* [[Aris Thorne|Aris-Thorne]] — Engineer who discovered patch set 4.19 and defended it to Corporate
 
 ## Appearances
 
@@ -66,9 +66,9 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 * `PSI-EMERGENCY-B-87`
 * `HSDR-DEMO-TRANSCRIPT`
 * `VITALS-MEETING-001`
-* [[FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]] (2019, draft)
-* [[FAMS-Java-Confrontation|FAMS Java Confrontation]] (2019, draft)
-* [[FAMS-Open-Source-Discovery|FAMS Open Source Discovery]] (2023, draft)
+* [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]] (2019, draft)
+* [[FAMS Java Confrontation|FAMS-Java-Confrontation]] (2019, draft)
+* [[FAMS Open Source Discovery|FAMS-Open-Source-Discovery]] (2023, draft)
 
 ## Trivia
 
@@ -82,4 +82,4 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 * Taught himself Java from the 1995 specification and cited Batista's SCJP credential as validation.
 * Rendered his first GUI in thirty-five years in 2023, then discovered public open source and called it beautiful.
 
-[[Cat-Characters|Category Characters]] [[Cat-Systems|Category Systems]]
+[[Category Characters|Cat-Characters]] [[Category Systems|Cat-Systems]]

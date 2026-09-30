@@ -32,10 +32,10 @@ Rapid, performative, improvisational. Narrates builds aloud, celebrates results 
 
 ## Relationships
 
-* [[Batista-Cakewalk|Batista Cakewalk]] — Brother and reluctant supervisor
-* [[Leo-Cakewalk|Leo Cakewalk]] — Nephew
-* [[Elena-Voss|Elena Voss]] — Safety critic
-* [[Marcus-Feld|Marcus Feld]] — Materials auditor
+* [[Batista Cakewalk|Batista-Cakewalk]] — Brother and reluctant supervisor
+* [[Leo Cakewalk|Leo-Cakewalk]] — Nephew
+* [[Elena Voss|Elena-Voss]] — Safety critic
+* [[Marcus Feld|Marcus-Feld]] — Materials auditor
 * [[FAMS|FAMS]] — Logging observer
 
 ## Appearances
@@ -49,4 +49,4 @@ Rapid, performative, improvisational. Narrates builds aloud, celebrates results 
 * Began sketching the HSDR-1200 in notes immediately after being grounded.
 * Refers to the S.F.R. as the furious big brother analogue to his own device.
 
-[[Cat-Characters|Category Characters]] [[Cat-Family|Category Family]] [[Cat-Independent-Research|Category Independent Research]]
+[[Category Characters|Cat-Characters]] [[Category Family|Cat-Family]] [[Category Independent Research|Cat-Independent-Research]]

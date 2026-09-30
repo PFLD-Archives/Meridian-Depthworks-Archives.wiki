@@ -8,7 +8,7 @@
 | **Type** | Private research corporation |
 | **Founded** | 1936 |
 | **Headquarters** | Meridian, Northminster |
-| **CEO** | [[Batista-Cakewalk|Batista Cakewalk]] |
+| **CEO** | [[Batista Cakewalk|Batista-Cakewalk]] |
 | **Subsidiaries** | [[Meridian Depthworks Centre]] |
 | **Status** | Active |
 
@@ -49,4 +49,4 @@ Parafield covertly ran the Vitals Initiative in Sector D, producing Leo Cakewalk
 * `VITALS-INITIATIVE`
 * `HSDR-1000-LOG`
 
-[[Cat-Organizations|Category Organizations]] [[Cat-Parafield-Corp|Category Parafield Corp]]
+[[Category Organizations|Cat-Organizations]] [[Category Parafield Corp|Cat-Parafield-Corp]]

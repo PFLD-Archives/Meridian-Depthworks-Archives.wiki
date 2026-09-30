@@ -4,4 +4,4 @@
 
 * [[Timeline|Timeline]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

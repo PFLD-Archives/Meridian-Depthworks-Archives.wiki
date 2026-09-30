@@ -4,4 +4,4 @@
 
 * [[Home|Home]]
 
-[[Cat-Hub|All categories]]
+[[All categories|Cat-Hub]]

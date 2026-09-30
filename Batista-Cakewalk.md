@@ -44,11 +44,11 @@ Precise and procedural in reactor contexts. Exhausted and self questioning in pr
 
 ## Relationships
 
-* [[Randi-Mathias|Randi Mathias]] — Site Director and principal check on authority
-* [[Pablo-Cakewalk|Pablo Cakewalk]] — Brother and unauthorized researcher
-* [[David-Robertson|David Robertson]] — Early confidant for care logistics
+* [[Randi Mathias|Randi-Mathias]] — Site Director and principal check on authority
+* [[Pablo Cakewalk|Pablo-Cakewalk]] — Brother and unauthorized researcher
+* [[David Robertson|David-Robertson]] — Early confidant for care logistics
 * [[FAMS|FAMS]] — Operational system for containment and secrecy
-* [[Leo-Cakewalk|Leo Cakewalk]] — Son and Vitals survivor
+* [[Leo Cakewalk|Leo-Cakewalk]] — Son and Vitals survivor
 
 ## Appearances
 
@@ -67,4 +67,4 @@ Precise and procedural in reactor contexts. Exhausted and self questioning in pr
 * Hums a Columbus folk song learned from his father while observing the container.
 * Holds a Sun Certified Java Programmer credential from the 90s, rediscovered by F.A.M.S. in 2019 and cited as validation of his JVM work.
 
-[[Cat-Characters|Category Characters]] [[Cat-Executive|Category Executive]] [[Cat-Cakewalk-Family|Category Cakewalk Family]]
+[[Category Characters|Cat-Characters]] [[Category Executive|Cat-Executive]] [[Category Cakewalk Family|Cat-Cakewalk-Family]]

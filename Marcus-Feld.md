@@ -23,9 +23,9 @@ Measured, dry, literal. Rarely raises voice, which increases weight of confirmat
 
 ## Relationships
 
-* [[Elena-Voss|Elena Voss]] — Analysis partner
-* [[Pablo-Cakewalk|Pablo Cakewalk]] — Builder under review
-* [[Batista-Cakewalk|Batista Cakewalk]] — Tasking authority
+* [[Elena Voss|Elena-Voss]] — Analysis partner
+* [[Pablo Cakewalk|Pablo-Cakewalk]] — Builder under review
+* [[Batista Cakewalk|Batista-Cakewalk]] — Tasking authority
 
 ## Appearances
 
@@ -35,4 +35,4 @@ Measured, dry, literal. Rarely raises voice, which increases weight of confirmat
 
 * Noted that the word mostly was doing significant work in Pablo's phrase contained mostly.
 
-[[Cat-Characters|Category Characters]] [[Cat-Operations|Category Operations]]
+[[Category Characters|Cat-Characters]] [[Category Operations|Cat-Operations]]
