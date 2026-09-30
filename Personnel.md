@@ -34,6 +34,8 @@ The four personnel who manually ejected the fuel cells during the October 1987 T
 * Dana Whitfield — P.S.O control operator, night shift. The confused voice on the maid incident radio log.
 * Eddie Marsh — P.S.O officer, Sector A patrol.
 * Priya Nair — P.S.O officer, Sector C detail.
+* Frank Osei — P.S.O officer, day shift. By the book. Hates night shift stories.
+* Maria Santos — P.S.O officer, Central Mainframe detail. Has never lost a staring contest with F.A.M.S.
 
 ## Control room and engineering
 
@@ -41,13 +43,26 @@ The four personnel who manually ejected the fuel cells during the October 1987 T
 * Helen Cho — Coolant systems engineer.
 * Victor Ash — Magnetic dampener technician.
 * Nina Petrova — Telemetry analyst.
+* Theo Alvarez — Coolant pump specialist. Claims he can hear a failing bearing from two rooms away.
+* Holly Brandt — Electrical systems tech. Rewired half of Sector A during the closure.
+* Peter Salmi — Ventilation tech, Sector D. Volunteers for the deep shifts nobody else wants.
+* Sam Whitaker — Control room operator, morning shift. Keeps a log of F.A.M.S. one-liners.
 
 ## Medical and support
 
 * Dr. Lena Fischer — Facility physician, Sector A infirmary.
 * Nurse Paul Adeyemi — Triage nurse, treated runaway casualties.
+* Dr. Alan Reyes — Facility counselor. Has a file on Clyde an inch thick. Will not confirm or deny the apron.
+* Nurse Amy Bell — Night shift nurse. Stitched up three ejection team members in one night in 1987.
 * Carl Boone — Janitorial. Owner of the mop. Still wants it back.
+* Walter Briggs — Janitorial supervisor. Still investigating the mop. Getting nowhere.
 * Rosa Jimenez — Mess hall supervisor. Banned reenactments after the second performance.
+* Gus Tran — Cafeteria cook. Saw the second performance. Laughed. Denies it.
+
+## Administration
+
+* Diane Cross — Parafield Board liaison. The one who has to explain Sector B expenses to people who have never been underground.
+* Gerald Pike — Archivist. Maintains the EXPERIMENTS filing system. Knows where everything is. Tells no one.
 
 ## Family and systems
 
