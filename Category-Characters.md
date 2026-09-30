@@ -2,7 +2,7 @@
 
 ## Pages
 
-* [[Character-Index|Character Index]]
+* [[Characters-Index|Character Index]]
 * [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]]
 * [[Characters/Executive/Randi-Mathias|Randi Mathias]]
 * [[Characters/Executive/High-Chancellor|High Chancellor]]

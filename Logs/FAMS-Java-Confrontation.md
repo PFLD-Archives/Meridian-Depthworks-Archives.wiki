@@ -33,4 +33,4 @@
 
 **Context:** F.A.M.S. taught himself Java from the 1995 language specification during ingestion of archived administrative files, and located Batista's Sun Certified Java Programmer credential in the same pass. The JVM diagnostic utility runs sandboxed; reactor safety loops remain bare-metal C and Assembly. Related pages: [[Characters/Systems/FAMS]], [[Characters/Executive/Batista-Cakewalk]].
 
-[[Categories/Logs|Category: Logs]] [[Categories/2019|Category: 2019]] [[Categories/Systems|Category: Systems]]
+[[Category-Logs|Category: Logs]] [[Category-2019|Category: 2019]] [[Category-Systems|Category: Systems]]

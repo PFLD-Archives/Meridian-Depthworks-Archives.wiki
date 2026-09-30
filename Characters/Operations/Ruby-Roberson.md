@@ -28,4 +28,4 @@ Ruby Roberson works at the Meridian Depthworks facility as a supervisor. She is 
 
 * Shares a surname with David Robertson, consistent with the engagement.
 
-[[Categories/Characters|Category: Characters]] [[Categories/Operations|Category: Operations]]
+[[Category-Characters|Category: Characters]] [[Category-Operations|Category: Operations]]

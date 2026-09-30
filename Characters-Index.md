@@ -11,4 +11,4 @@ Index of dramatis personae with group affiliation and primary archive source.
 
 See [[Key Figures]] for the quick roster table.
 
-[[Categories/Characters|Category: Characters]]
+[[Category-Characters|Category: Characters]]

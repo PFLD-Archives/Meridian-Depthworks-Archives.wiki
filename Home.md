@@ -17,7 +17,7 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 | **Facility** | [[Meridian Depthworks Centre]] |
 | **Technology** | [[S F R Mark I]], [[HSDR-1000]] |
 | **Project** | [[Vitals Initiative]] |
-| **People** | [[Key Figures]], [[Character-Index]] |
+| **People** | [[Key Figures]], [[Characters-Index]] |
 | **Chronology** | [[Timeline]] |
 
 ## Characters by group
@@ -31,4 +31,4 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 
 **[[S F R Mark I]]** — Decommissioned pulsed superstructure with Hex Triad lasers, redacted fuel grades, and the 1987 runaway that proved ejection timing is decisive.
 
-[[Categories/Wiki|Category: Wiki]]
+[[Category-Wiki|Category: Wiki]]

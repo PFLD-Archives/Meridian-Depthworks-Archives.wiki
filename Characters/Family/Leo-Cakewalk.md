@@ -42,4 +42,4 @@ Newborn. Orange aura with heartbeat matched pulsing in fluid. Gurgling vocalizat
 * Name was not assigned in a decree but on masking tape before legal recognition.
 * F.A.M.S. plays a soft chime in his presence on tape.
 
-[[Categories/Characters|Category: Characters]] [[Categories/Family|Category: Family]] [[Categories/Vitals|Category: Vitals]]
+[[Category-Characters|Category: Characters]] [[Category-Family|Category: Family]] [[Category-Vitals|Category: Vitals]]

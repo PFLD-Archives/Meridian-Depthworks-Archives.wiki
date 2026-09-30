@@ -35,4 +35,4 @@ Observant, blunt, evidence driven. Asks sourcing and mechanism questions first. 
 
 * Described the HSDR device as among the most reckless outputs of unauthorized research while confirming it functioned.
 
-[[Categories/Characters|Category: Characters]] [[Categories/Operations|Category: Operations]]
+[[Category-Characters|Category: Characters]] [[Category-Operations|Category: Operations]]

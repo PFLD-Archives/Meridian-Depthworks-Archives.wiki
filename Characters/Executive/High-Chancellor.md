@@ -30,4 +30,4 @@ The decree invokes Batista's grandfather as founder of democratic balance and wa
 
 * Signs per libertas et unitatem under parliamentary guard seal.
 
-[[Categories/Characters|Category: Characters]] [[Categories/Executive|Category: Executive]] [[Categories/Parliament|Category: Parliament]]
+[[Category-Characters|Category: Characters]] [[Category-Executive|Category: Executive]] [[Category-Parliament|Category: Parliament]]

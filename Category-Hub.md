@@ -4,41 +4,41 @@ All wiki categories. Each category page lists its member pages.
 
 ## Organization
 
-* [[Categories/Parafield-Corp|Parafield Corp]]
-* [[Categories/Organizations|Organizations]]
+* [[Category-Parafield-Corp|Parafield Corp]]
+* [[Category-Organizations|Organizations]]
 
 ## People
 
-* [[Categories/Characters|Characters]]
-* [[Categories/Executive|Executive]]
-* [[Categories/Operations|Operations]]
-* [[Categories/Family|Family]]
-* [[Categories/Cakewalk-Family|Cakewalk Family]]
-* [[Categories/Systems|Systems]]
-* [[Categories/Parliament|Parliament]]
+* [[Category-Characters|Characters]]
+* [[Category-Executive|Executive]]
+* [[Category-Operations|Operations]]
+* [[Category-Family|Family]]
+* [[Category-Cakewalk-Family|Cakewalk Family]]
+* [[Category-Systems|Systems]]
+* [[Category-Parliament|Parliament]]
 
 ## Places and Technology
 
-* [[Categories/Locations|Locations]]
-* [[Categories/Technology|Technology]]
-* [[Categories/Reactors|Reactors]]
+* [[Category-Locations|Locations]]
+* [[Category-Technology|Technology]]
+* [[Category-Reactors|Reactors]]
 
 ## Projects and Research
 
-* [[Categories/Projects|Projects]]
-* [[Categories/Vitals|Vitals]]
-* [[Categories/Sector-D|Sector D]]
-* [[Categories/Unauthorized-Research|Unauthorized Research]]
-* [[Categories/Independent-Research|Independent Research]]
+* [[Category-Projects|Projects]]
+* [[Category-Vitals|Vitals]]
+* [[Category-Sector-D|Sector D]]
+* [[Category-Unauthorized-Research|Unauthorized Research]]
+* [[Category-Independent-Research|Independent Research]]
 
 ## Logs and Events
 
-* [[Categories/Logs|Logs]]
-* [[Categories/2019|2019]]
-* [[Categories/2023|2023]]
-* [[Categories/Chronology|Chronology]]
-* [[Categories/Weapons|Weapons]]
+* [[Category-Logs|Logs]]
+* [[Category-2019|2019]]
+* [[Category-2023|2023]]
+* [[Category-Chronology|Chronology]]
+* [[Category-Weapons|Weapons]]
 
 ## Meta
 
-* [[Categories/Wiki|Wiki]]
+* [[Category-Wiki|Wiki]]
