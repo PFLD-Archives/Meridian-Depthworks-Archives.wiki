@@ -13,15 +13,17 @@ Chronology of dated references with placement for undated technical doctrine.
 | 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
 | Post 87, undated | HSDR demonstration, eleven second fire, HSDR-INC-001, teardown ordered | `HSDR-DEMO-TRANSCRIPT` |
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
-| 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | [[Log-Public-Disclosures]] |
-| 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | [[Log-Public-Disclosures]] |
+| 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | `Log-Public-Disclosures` (in main repo) |
+| 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | `Log-Public-Disclosures` (in main repo) |
 | 2018 | Facility reopens, F.A.M.S. returns, reviews servers and 87 causes, begins self directed upgrades | F.A.M.S. file |
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[FAMS-Thorne-Confrontation]] (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[FAMS-Java-Confrontation]] (draft) |
 | November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[FAMS-Open-Source-Discovery]] (draft) |
+| 2024 | Clyde Harry dies in car accident | [[Clyde-Harry|Clyde Harry]] |
 | 2055 | David Robertson dies of brain tumors | [[David Robertson|David-Robertson]] |
 | 2063 | Randi Mathias dies of heart complications | [[Randi Mathias|Randi-Mathias]] |
 | 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Pablo Cakewalk|Pablo-Cakewalk]] |
+| 2019 | Patrick Anderson murdered by gunshot wound to the head | [[Patrick-Anderson|Patrick Anderson]] |
 | Ongoing | C-2500 operations, SOP ignitions, Acheron readiness, override drills | `PSI-SOP-B-REAC`, `PSI-C2500-SPEC-68` |
 
 ## Notes
@@ -37,6 +39,6 @@ Chronology of dated references with placement for undated technical doctrine.
 * Runaway era: `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001`
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
 * Return era: F.A.M.S. file, [[FAMS-Thorne-Confrontation]], [[FAMS-Java-Confrontation]], [[FAMS-Open-Source-Discovery]]
-* Closure era: [[Log-MDC-Meltdown-News]], [[Log-Public-Disclosures]]
+* Closure era: `Log-MDC-Meltdown-News` (in main repo), `Log-Public-Disclosures` (in main repo)
 
 [[Category Chronology|Cat-Chronology]]

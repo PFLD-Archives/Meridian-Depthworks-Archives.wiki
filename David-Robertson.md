@@ -31,6 +31,8 @@ Warm, wry, practical. Responds to paradigm shifts with hospitality and task acce
 * [[Leo Cakewalk|Leo-Cakewalk]] — Care recipient
 * [[FAMS|FAMS]] — Supervising system
 * [[Ruby Roberson|Ruby-Roberson]] — Fiancée and supervisor
+* [[Clyde Harry|Clyde-Harry]] — Close friend, bonded over quiet competence
+* [[Patrick Anderson|Patrick-Anderson]] — Prank target turned physical adversary; Robertson won their fight
 
 ## Appearances
 

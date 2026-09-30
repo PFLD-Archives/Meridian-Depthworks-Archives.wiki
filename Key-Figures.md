@@ -11,6 +11,8 @@ This page is the quick roster. Solo profiles live in the Characters folder with 
 * [[David Robertson|David-Robertson]] Senior scientist (1966 to 2055), calibration to childcare, R:O supervisor
 * [[Aris Thorne|Aris-Thorne]] Computer engineer, discovered patch set 4.19 in 2019
 * [[Ruby Roberson|Ruby-Roberson]] Supervisor, engaged to David Robertson
+* [[Clyde Harry|Clyde-Harry]] Shy scientist (1972 to 2003), David's close friend
+* [[Patrick Anderson|Patrick-Anderson]] P.S.O personnel (1968 to 2019), murdered
 * [[Leo Cakewalk|Leo-Cakewalk]] Sole Vitals survivor, citizen and heir
 * [[High Chancellor|High-Chancellor]] Voice of Parliament sanction
 * [[Parliament]] Legislative body, constitutional check on Parafield
@@ -68,6 +70,18 @@ Full profile: [[Marcus Feld|Marcus-Feld]]
 Senior scientist (1966 to 2055).
 
 Pulled from calibration into Sector D and stayed. Recognized perfect stabilization on sight, volunteered for formula duty, brought humor and steadiness to a secret household. Known for supervising Reactor Operations from time to time and logging weekly reports for Randi. Engaged to Ruby Roberson, his supervisor. Died of brain tumors in 2055.
+
+## Clyde Harry
+
+Shy scientist (1972 to 2024). Spent most of his time as a simple scientist despite partial R:O duties. Close friends with David Robertson. Died in a car accident six years after the facility reopened.
+
+Full profile: [[Clyde-Harry|Clyde Harry]]
+
+## Patrick Anderson
+
+P.S.O personnel (1968 to 2019). Known for pranking David Robertson, which escalated to a physical fight that Robertson won. Murdered by a gunshot wound to the head from a 7.62x51mm round. Case unsolved.
+
+Full profile: [[Patrick-Anderson|Patrick Anderson]]
 
 Full profile: [[David Robertson|David-Robertson]]
 

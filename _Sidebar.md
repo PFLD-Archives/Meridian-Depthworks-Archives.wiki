@@ -29,12 +29,8 @@ Operations
 * [[David Robertson|David-Robertson]]
 * [[Aris Thorne|Aris-Thorne]]
 * [[Ruby Roberson|Ruby-Roberson]]
-
-Logs
-
-* [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]]
-* [[FAMS Java Confrontation|FAMS-Java-Confrontation]]
-* [[FAMS Open Source Discovery|FAMS-Open-Source-Discovery]]
+* [[Clyde Harry|Clyde-Harry]]
+* [[Patrick Anderson|Patrick-Anderson]]
 
 Family
 
