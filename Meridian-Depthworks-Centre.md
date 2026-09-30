@@ -70,10 +70,10 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 * `VITALS-MEETING-001`
 * `VITAL-CRITICAL-092`
 * `VITAL-AFTERMATH-09`
-* `Log-MDC-Meltdown-News` (in main repo)
-* `Log-Public-Disclosures` (in main repo)
-* [[FAMS-Thorne-Confrontation]]
-* [[FAMS-Java-Confrontation]]
-* [[FAMS-Open-Source-Discovery]]
+* `LOGS/1987/10-18/Log-MDC-Meltdown-News.md`
+* `LOGS/1992/03-14/Log-Public-Disclosures.md`
+* `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md`
+* `LOGS/2019/11-12/FAMS-Java-Confrontation.md`
+* `LOGS/2023/11-14/FAMS-Open-Source-Discovery.md`
 
 [[Category Locations|Cat-Locations]] [[Category Meridian Depthworks|Cat-Meridian-Depthworks]]

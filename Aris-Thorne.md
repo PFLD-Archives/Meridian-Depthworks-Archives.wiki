@@ -9,7 +9,7 @@
 | **Occupation** | Computer engineer |
 | **Location** | Main Core Monitoring Bay, Level 4 |
 | **Status** | Active |
-| **First appearance** | [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]] (draft) |
+| **First appearance** | `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md` (draft) |
 
 ## Biography
 
@@ -30,8 +30,8 @@ Direct and informal, comfortable addressing the facility AI as a peer. Uses dry 
 
 ## Appearances
 
-* [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]] (draft)
-* [[FAMS Java Confrontation|FAMS-Java-Confrontation]] (draft, November 12 2019)
+* `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md` (draft)
+* `LOGS/2019/11-12/FAMS-Java-Confrontation.md` (draft, November 12 2019)
 
 ## Trivia
 

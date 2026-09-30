@@ -26,7 +26,7 @@ Parafield established the **Meridian Scientific Centre** on the Northminster sal
 
 ### Closure and Lambda Thrives (1992)
 
-Following the 1987 Thermal Runaway and subsequent facility closure, Parliament mandated public disclosure of radiation logs in 1992. The Meridian District formally requested the data under public transparency law. Parafield complied, publishing analysis logs covering all facility sectors. The same year, Parliament redirected Parafield's attention to the **Lambda Research Complex (L.F.C.)**, moving most of the M.D.C. workforce to Southwestern where the Lambda Research Complex resides. This Lambda Thrives initiative kept Parafield's scientific talent productive while the M.D.C. underwent decontamination. Source: `Log-Public-Disclosures` (in main repo).
+Following the 1987 Thermal Runaway and subsequent facility closure, Parliament mandated public disclosure of radiation logs in 1992. The Meridian District formally requested the data under public transparency law. Parafield complied, publishing analysis logs covering all facility sectors. The same year, Parliament redirected Parafield's attention to the **Lambda Research Complex (L.F.C.)**, moving most of the M.D.C. workforce to Southwestern where the Lambda Research Complex resides. This Lambda Thrives initiative kept Parafield's scientific talent productive while the M.D.C. underwent decontamination. Source: `LOGS/1992/03-14/Log-Public-Disclosures.md`.
 
 ### Reactor era
 

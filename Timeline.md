@@ -13,12 +13,12 @@ Chronology of dated references with placement for undated technical doctrine.
 | 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
 | Post 87, undated | HSDR demonstration, eleven second fire, HSDR-INC-001, teardown ordered | `HSDR-DEMO-TRANSCRIPT` |
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
-| 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | `Log-Public-Disclosures` (in main repo) |
-| 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | `Log-Public-Disclosures` (in main repo) |
+| 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | `LOGS/1992/03-14/Log-Public-Disclosures.md` |
+| 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | `LOGS/1992/03-14/Log-Public-Disclosures.md` |
 | 2018 | Facility reopens, F.A.M.S. returns, reviews servers and 87 causes, begins self directed upgrades | F.A.M.S. file |
-| October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[FAMS-Thorne-Confrontation]] (draft) |
-| November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[FAMS-Java-Confrontation]] (draft) |
-| November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[FAMS-Open-Source-Discovery]] (draft) |
+| October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md` (draft) |
+| November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | `LOGS/2019/11-12/FAMS-Java-Confrontation.md` (draft) |
+| November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | `LOGS/2023/11-14/FAMS-Open-Source-Discovery.md` (draft) |
 | 2024 | Clyde Harry dies in car accident | [[Clyde-Harry|Clyde Harry]] |
 | 2055 | David Robertson dies of brain tumors | [[David Robertson|David-Robertson]] |
 | 2063 | Randi Mathias dies of heart complications | [[Randi Mathias|Randi-Mathias]] |
@@ -38,7 +38,7 @@ Chronology of dated references with placement for undated technical doctrine.
 * Vitals era: `VITALS-INITIATIVE`, `VITALS-DEEP-LOG`, `VITAL-CRITICAL-092`, `VITAL-AFTERMATH-09`, `AGREEMENT-MAIL`
 * Runaway era: `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001`
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
-* Return era: F.A.M.S. file, [[FAMS-Thorne-Confrontation]], [[FAMS-Java-Confrontation]], [[FAMS-Open-Source-Discovery]]
-* Closure era: `Log-MDC-Meltdown-News` (in main repo), `Log-Public-Disclosures` (in main repo)
+* Return era: F.A.M.S. file, `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md`, `LOGS/2019/11-12/FAMS-Java-Confrontation.md`, `LOGS/2023/11-14/FAMS-Open-Source-Discovery.md`
+* Closure era: `LOGS/1987/10-18/Log-MDC-Meltdown-News.md`, `LOGS/1992/03-14/Log-Public-Disclosures.md`
 
 [[Category Chronology|Cat-Chronology]]
