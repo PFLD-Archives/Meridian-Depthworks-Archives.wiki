@@ -31,4 +31,4 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 
 **[[S F R Mark I]]** — Decommissioned pulsed superstructure with Hex Triad lasers, redacted fuel grades, and the 1987 runaway that proved ejection timing is decisive.
 
-[[Cat-Wiki|Category: Wiki]]
+[[Cat-Wiki|Category Wiki]]

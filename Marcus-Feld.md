@@ -35,4 +35,4 @@ Measured, dry, literal. Rarely raises voice, which increases weight of confirmat
 
 * Noted that the word mostly was doing significant work in Pablo's phrase contained mostly.
 
-[[Cat-Characters|Category: Characters]] [[Cat-Operations|Category: Operations]]
+[[Cat-Characters|Category Characters]] [[Cat-Operations|Category Operations]]

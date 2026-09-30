@@ -78,4 +78,4 @@ The **Mark II Synthetic Fusion Reactor** replaced Mark I and is the current core
 * `PSI-SOP-B-REAC`
 * `PSI-EMERGENCY-B-87`
 
-[[Cat-Technology|Category: Technology]] [[Cat-Reactors|Category: Reactors]]
+[[Cat-Technology|Category Technology]] [[Cat-Reactors|Category Reactors]]

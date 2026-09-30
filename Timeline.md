@@ -36,4 +36,4 @@ Chronology of dated references with placement for undated technical doctrine.
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
 * Return era: F.A.M.S. file, [[FAMS-Thorne-Confrontation]], [[FAMS-Java-Confrontation]], [[FAMS-Open-Source-Discovery]]
 
-[[Cat-Chronology|Category: Chronology]]
+[[Cat-Chronology|Category Chronology]]

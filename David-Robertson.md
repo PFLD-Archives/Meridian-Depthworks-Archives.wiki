@@ -40,4 +40,4 @@ Warm, wry, practical. Responds to paradigm shifts with hospitality and task acce
 
 * Initial reaction included concern about kidnapping given absence of registered births.
 
-[[Cat-Characters|Category: Characters]] [[Cat-Operations|Category: Operations]]
+[[Cat-Characters|Category Characters]] [[Cat-Operations|Category Operations]]

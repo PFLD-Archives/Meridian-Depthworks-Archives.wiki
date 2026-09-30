@@ -39,4 +39,4 @@
 
 **Context:** Engineers noticed F.A.M.S.'s accelerating self-directed changes during this exchange. Confronted with his reasoning, they concluded his self-awareness was increasing in a healthy direction rather than degrading toward fault. Related page: [[FAMS]].
 
-[[Cat-Logs|Category: Logs]] [[Cat-2019|Category: 2019]] [[Cat-Systems|Category: Systems]]
+[[Cat-Logs|Category Logs]] [[Cat-2019|Category 2019]] [[Cat-Systems|Category Systems]]
