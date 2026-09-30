@@ -5,10 +5,10 @@ The **Vitals Initiative** (filed as **VITAL Initiative** and **THE-VITALS-INITIA
 | Vitals Initiative | |
 |---|---|
 | **Type** | Soul synthesis heritage project |
-| **Lead** | [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] |
+| **Lead** | [[Batista-Cakewalk|Batista Cakewalk]] |
 | **Location** | Sector D deep site |
 | **Method** | 15 percent essence starter culture |
-| **Result** | V-5 / [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]], 98.2 percent sync |
+| **Result** | V-5 / [[Leo-Cakewalk|Leo Cakewalk]], 98.2 percent sync |
 | **Status** | Sanctioned April 14 1986 |
 | **First appearance** | `VITALS-INITIATIVE` |
 
@@ -22,7 +22,7 @@ Five Vesta grade egg containers at 38.5 degrees in synthetic amniotic fluid. V-1
 
 ## Nursery
 
-Surplus executive furniture moved to salt vault. Rocking chair, rug, folk song, heartbeat matched pulsing. Disclosure to [[Characters/Executive/Randi-Mathias|Randi Mathias]] and [[Characters/Operations/David-Robertson|David Robertson]] in `VITALS-MEETING-001`. Independent discovery by Pablo Cakewalk. F.A.M.S. set nursery optimal life support, executed encryption wipe, and downloaded parenting references.
+Surplus executive furniture moved to salt vault. Rocking chair, rug, folk song, heartbeat matched pulsing. Disclosure to [[Randi-Mathias|Randi Mathias]] and [[David-Robertson|David Robertson]] in `VITALS-MEETING-001`. Independent discovery by Pablo Cakewalk. F.A.M.S. set nursery optimal life support, executed encryption wipe, and downloaded parenting references.
 
 ## Crisis and sanction
 

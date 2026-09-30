@@ -3,6 +3,6 @@
 ## Pages
 
 * [[Vitals-Initiative|Vitals Initiative]]
-* [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]]
+* [[Leo-Cakewalk|Leo Cakewalk]]
 
 [[Cat-Hub|All categories]]

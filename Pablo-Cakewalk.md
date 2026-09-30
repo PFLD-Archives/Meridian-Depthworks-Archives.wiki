@@ -32,11 +32,11 @@ Rapid, performative, improvisational. Narrates builds aloud, celebrates results 
 
 ## Relationships
 
-* [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] — Brother and reluctant supervisor
-* [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]] — Nephew
-* [[Characters/Operations/Elena-Voss|Elena Voss]] — Safety critic
-* [[Characters/Operations/Marcus-Feld|Marcus Feld]] — Materials auditor
-* [[Characters/Systems/FAMS|FAMS]] — Logging observer
+* [[Batista-Cakewalk|Batista Cakewalk]] — Brother and reluctant supervisor
+* [[Leo-Cakewalk|Leo Cakewalk]] — Nephew
+* [[Elena-Voss|Elena Voss]] — Safety critic
+* [[Marcus-Feld|Marcus Feld]] — Materials auditor
+* [[FAMS|FAMS]] — Logging observer
 
 ## Appearances
 

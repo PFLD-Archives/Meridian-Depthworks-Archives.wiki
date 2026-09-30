@@ -23,9 +23,9 @@ Observant, blunt, evidence driven. Asks sourcing and mechanism questions first. 
 
 ## Relationships
 
-* [[Characters/Operations/Marcus-Feld|Marcus Feld]] — Analysis partner
-* [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] — Tasking authority
-* [[Characters/Family/Pablo-Cakewalk|Pablo Cakewalk]] — Builder under review
+* [[Marcus-Feld|Marcus Feld]] — Analysis partner
+* [[Batista-Cakewalk|Batista Cakewalk]] — Tasking authority
+* [[Pablo-Cakewalk|Pablo Cakewalk]] — Builder under review
 
 ## Appearances
 

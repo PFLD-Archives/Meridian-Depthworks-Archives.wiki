@@ -2,10 +2,10 @@
 
 ## Pages
 
-* [[Characters/Operations/Elena-Voss|Elena Voss]]
-* [[Characters/Operations/Marcus-Feld|Marcus Feld]]
-* [[Characters/Operations/David-Robertson|David Robertson]]
-* [[Characters/Operations/Aris-Thorne|Aris Thorne]]
-* [[Characters/Operations/Ruby-Roberson|Ruby Roberson]]
+* [[Elena-Voss|Elena Voss]]
+* [[Marcus-Feld|Marcus Feld]]
+* [[David-Robertson|David Robertson]]
+* [[Aris-Thorne|Aris Thorne]]
+* [[Ruby-Roberson|Ruby Roberson]]
 
 [[Cat-Hub|All categories]]

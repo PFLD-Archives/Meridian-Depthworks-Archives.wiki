@@ -8,7 +8,7 @@ The **Meridian Depthworks Centre (M.D.C.)** is the primary subterranean research
 | **Operator** | Parafield Scientific Innovators |
 | **Power source** | S.F.R. Mark II (Mark I decommissioned after 1987) |
 | **Sectors** | A, B, C, D, Tartarus Zone |
-| **AI** | [[Characters/Systems/FAMS|FAMS]] |
+| **AI** | [[FAMS|FAMS]] |
 | **Status** | Operational, reopened 2018 after post 1987 closure |
 
 ## History
@@ -68,8 +68,8 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 * `VITALS-MEETING-001`
 * `VITAL-CRITICAL-092`
 * `VITAL-AFTERMATH-09`
-* [[Logs/FAMS-Thorne-Confrontation]]
-* [[Logs/FAMS-Java-Confrontation]]
-* [[Logs/FAMS-Open-Source-Discovery]]
+* [[FAMS-Thorne-Confrontation]]
+* [[FAMS-Java-Confrontation]]
+* [[FAMS-Open-Source-Discovery]]
 
 [[Cat-Locations|Category: Locations]] [[Cat-Meridian-Depthworks|Category: Meridian Depthworks]]

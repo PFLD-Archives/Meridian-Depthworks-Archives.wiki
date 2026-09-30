@@ -8,7 +8,7 @@
 | **Type** | Private research corporation |
 | **Founded** | 1936 |
 | **Headquarters** | Meridian, Northminster |
-| **CEO** | [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] |
+| **CEO** | [[Batista-Cakewalk|Batista Cakewalk]] |
 | **Subsidiaries** | [[Meridian Depthworks Centre]] |
 | **Status** | Active |
 
@@ -37,7 +37,7 @@ Parafield covertly ran the Vitals Initiative in Sector D, producing Leo Cakewalk
 * **Reactor Operations** — S.F.R. Mark I and Mark II cores, C-2500 Catalyzer doctrine
 * **Sector D research** — Vitals Initiative, soul synthesis
 * **Independent research** — Unauthorized builds such as the HSDR-1000
-* **Facility systems** — [[Characters/Systems/FAMS|FAMS]] and Central Mainframe
+* **Facility systems** — [[FAMS|FAMS]] and Central Mainframe
 
 ## Appearances
 

@@ -18,9 +18,9 @@ The decree invokes Batista's grandfather as founder of democratic balance and wa
 
 ## Relationships
 
-* [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] — Grantee and warned party
-* [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]] — Recognized citizen
-* [[Characters/Executive/Randi-Mathias|Randi Mathias]] — Implementing officer
+* [[Batista-Cakewalk|Batista Cakewalk]] — Grantee and warned party
+* [[Leo-Cakewalk|Leo Cakewalk]] — Recognized citizen
+* [[Randi-Mathias|Randi Mathias]] — Implementing officer
 
 ## Appearances
 

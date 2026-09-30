@@ -26,11 +26,11 @@ Warm, wry, practical. Responds to paradigm shifts with hospitality and task acce
 
 ## Relationships
 
-* [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]] — Confidant
-* [[Characters/Executive/Randi-Mathias|Randi Mathias]] — Peer
-* [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]] — Care recipient
-* [[Characters/Systems/FAMS|FAMS]] — Supervising system
-* [[Characters/Operations/Ruby-Roberson|Ruby Roberson]] — Fiancée and supervisor
+* [[Batista-Cakewalk|Batista Cakewalk]] — Confidant
+* [[Randi-Mathias|Randi Mathias]] — Peer
+* [[Leo-Cakewalk|Leo Cakewalk]] — Care recipient
+* [[FAMS|FAMS]] — Supervising system
+* [[Ruby-Roberson|Ruby Roberson]] — Fiancée and supervisor
 
 ## Appearances
 

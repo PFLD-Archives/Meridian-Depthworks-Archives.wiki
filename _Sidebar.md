@@ -18,29 +18,29 @@ Characters
 
 Executive
 
-* [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]]
-* [[Characters/Executive/Randi-Mathias|Randi Mathias]]
-* [[Characters/Executive/High-Chancellor|High Chancellor]]
+* [[Batista-Cakewalk|Batista Cakewalk]]
+* [[Randi-Mathias|Randi Mathias]]
+* [[High-Chancellor|High Chancellor]]
 
 Operations
 
-* [[Characters/Operations/Elena-Voss|Elena Voss]]
-* [[Characters/Operations/Marcus-Feld|Marcus Feld]]
-* [[Characters/Operations/David-Robertson|David Robertson]]
-* [[Characters/Operations/Aris-Thorne|Aris Thorne]]
-* [[Characters/Operations/Ruby-Roberson|Ruby Roberson]]
+* [[Elena-Voss|Elena Voss]]
+* [[Marcus-Feld|Marcus Feld]]
+* [[David-Robertson|David Robertson]]
+* [[Aris-Thorne|Aris Thorne]]
+* [[Ruby-Roberson|Ruby Roberson]]
 
 Logs
 
-* [[Logs/FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]]
-* [[Logs/FAMS-Java-Confrontation|FAMS Java Confrontation]]
-* [[Logs/FAMS-Open-Source-Discovery|FAMS Open Source Discovery]]
+* [[FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]]
+* [[FAMS-Java-Confrontation|FAMS Java Confrontation]]
+* [[FAMS-Open-Source-Discovery|FAMS Open Source Discovery]]
 
 Family
 
-* [[Characters/Family/Pablo-Cakewalk|Pablo Cakewalk]]
-* [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]]
+* [[Pablo-Cakewalk|Pablo Cakewalk]]
+* [[Leo-Cakewalk|Leo Cakewalk]]
 
 Systems
 
-* [[Characters/Systems/FAMS|FAMS]]
+* [[FAMS|FAMS]]

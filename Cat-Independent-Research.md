@@ -2,6 +2,6 @@
 
 ## Pages
 
-* [[Characters/Family/Pablo-Cakewalk|Pablo Cakewalk]]
+* [[Pablo-Cakewalk|Pablo Cakewalk]]
 
 [[Cat-Hub|All categories]]

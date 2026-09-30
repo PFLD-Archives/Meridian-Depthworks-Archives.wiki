@@ -2,8 +2,8 @@
 
 ## Pages
 
-* [[Characters/Executive/Batista-Cakewalk|Batista Cakewalk]]
-* [[Characters/Family/Pablo-Cakewalk|Pablo Cakewalk]]
-* [[Characters/Family/Leo-Cakewalk|Leo Cakewalk]]
+* [[Batista-Cakewalk|Batista Cakewalk]]
+* [[Pablo-Cakewalk|Pablo Cakewalk]]
+* [[Leo-Cakewalk|Leo Cakewalk]]
 
 [[Cat-Hub|All categories]]

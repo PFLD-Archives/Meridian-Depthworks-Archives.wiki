@@ -64,7 +64,7 @@ Coolant flood risks thermal stall. Purge requires 90 second recharge. Five to si
 
 1987 Thermal Runaway from failed primary scram reached STI 10.0 with golden glow. Saved only by synchronized ejection. Proof that scram failure can escalate fully and that ejection timing is decisive. The incident led directly to decommissioning: Mark I never returned to service, and the facility entered a long closure ending in 2018.
 
-Later analysis by F.A.M.S. in 2018 and 2019 disputed the mechanical failure verdict. After fourteen months parsing 87 logs he concluded the true cause was thread starvation during peak telemetry spikes compounded by human response delay, motivating his self-directed sub node architecture. See [[Characters/Systems/FAMS]].
+Later analysis by F.A.M.S. in 2018 and 2019 disputed the mechanical failure verdict. After fourteen months parsing 87 logs he concluded the true cause was thread starvation during peak telemetry spikes compounded by human response delay, motivating his self-directed sub node architecture. See [[FAMS]].
 
 ## Successor
 
