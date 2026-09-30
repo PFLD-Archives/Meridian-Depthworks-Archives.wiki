@@ -13,6 +13,7 @@ This page is the quick roster. Solo profiles live in the Characters folder with 
 * [[Ruby Roberson|Ruby-Roberson]] Supervisor, engaged to David Robertson
 * [[Leo Cakewalk|Leo-Cakewalk]] Sole Vitals survivor, citizen and heir
 * [[High Chancellor|High-Chancellor]] Voice of Parliament sanction
+* [[Parliament]] Legislative body, constitutional check on Parafield
 
 ## Batista Nigel Cakewalk
 

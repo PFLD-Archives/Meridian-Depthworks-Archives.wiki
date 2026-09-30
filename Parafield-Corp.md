@@ -24,6 +24,10 @@ Woodworking was later brought back as an active division. The craft performed we
 
 Parafield established the **Meridian Scientific Centre** on the Northminster salt deposit as its primary research site. The facility was renamed **Meridian Depthworks Centre** in the 1950s as its work shifted from surface-adjacent study to deep subterranean operations. Full facility history: [[Meridian Depthworks Centre]].
 
+### Closure and Lambda Thrives (1992)
+
+Following the 1987 Thermal Runaway and subsequent facility closure, Parliament mandated public disclosure of radiation logs in 1992. The Meridian District formally requested the data under public transparency law. Parafield complied, publishing analysis logs covering all facility sectors. The same year, Parliament redirected Parafield's attention to the **Lambda Research Complex (L.F.C.)**, moving most of the M.D.C. workforce to Southwestern where the Lambda Research Complex resides. This Lambda Thrives initiative kept Parafield's scientific talent productive while the M.D.C. underwent decontamination. Source: [[Log-Public-Disclosures]].
+
 ### Reactor era
 
 Under Batista Cakewalk's leadership Parafield developed Project Synthetic and the S.F.R. Mark I superstructure, later decommissioned after the 1987 Thermal Runaway. The Mark II core now operates in its place. See [[S F R Mark I]].

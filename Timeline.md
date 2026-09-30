@@ -13,6 +13,8 @@ Chronology of dated references with placement for undated technical doctrine.
 | 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
 | Post 87, undated | HSDR demonstration, eleven second fire, HSDR-INC-001, teardown ordered | `HSDR-DEMO-TRANSCRIPT` |
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
+| 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | [[Log-Public-Disclosures]] |
+| 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | [[Log-Public-Disclosures]] |
 | 2018 | Facility reopens, F.A.M.S. returns, reviews servers and 87 causes, begins self directed upgrades | F.A.M.S. file |
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[FAMS-Thorne-Confrontation]] (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[FAMS-Java-Confrontation]] (draft) |
@@ -35,5 +37,6 @@ Chronology of dated references with placement for undated technical doctrine.
 * Runaway era: `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001`
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
 * Return era: F.A.M.S. file, [[FAMS-Thorne-Confrontation]], [[FAMS-Java-Confrontation]], [[FAMS-Open-Source-Discovery]]
+* Closure era: [[Log-MDC-Meltdown-News]], [[Log-Public-Disclosures]]
 
 [[Category Chronology|Cat-Chronology]]

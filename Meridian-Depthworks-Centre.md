@@ -54,6 +54,8 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 * Collapse in 82 leading to Sector D decertification
 * 1987 Thermal Runaway, synchronized ejection save, and decommission of Mark I
 * Facility closure from 1987 until reopening in 2018
+* 1992 Parliament mandate for public radiation log disclosure
+* 1992 Lambda Thrives initiative redirects workforce to L.F.C.
 * HSDR demonstration and wall loss, logged as HSDR-INC-001
 * Vitals disclosure, crisis, and 1986 sanction
 * 2019 discovery of F.A.M.S. self directed patch set 4.19
@@ -68,6 +70,8 @@ Housing for F.A.M.S. Contains one manual override for Desync Vent Protocol. Rema
 * `VITALS-MEETING-001`
 * `VITAL-CRITICAL-092`
 * `VITAL-AFTERMATH-09`
+* [[Log-MDC-Meltdown-News]]
+* [[Log-Public-Disclosures]]
 * [[FAMS-Thorne-Confrontation]]
 * [[FAMS-Java-Confrontation]]
 * [[FAMS-Open-Source-Discovery]]
