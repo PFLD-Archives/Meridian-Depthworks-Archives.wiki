@@ -24,11 +24,11 @@ Newborn. Orange aura with heartbeat matched pulsing in fluid. Gurgling vocalizat
 
 ## Relationships
 
-* [[Batista Cakewalk|Batista-Cakewalk]] — Father and progenitor
-* [[Pablo Cakewalk|Pablo-Cakewalk]] — Uncle
-* [[Randi Mathias|Randi-Mathias]] — Protector by protocol
-* [[David Robertson|David-Robertson]] — Care provider
-* [[FAMS|FAMS]] — Guardian system
+* [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] — Father and progenitor
+* [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] — Uncle
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Protector by protocol
+* [[David Robertson|Characters/Operations/David-Robertson]] — Care provider
+* [[Characters/Systems/FAMS|FAMS]] — Guardian system
 
 ## Appearances
 

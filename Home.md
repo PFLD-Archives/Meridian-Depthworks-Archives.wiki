@@ -22,10 +22,10 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 
 ## Characters by group
 
-* Executive: [[Batista Cakewalk|Batista-Cakewalk]], [[Randi Mathias|Randi-Mathias]], [[High Chancellor|High-Chancellor]]
-* Operations: [[Elena Voss|Elena-Voss]], [[Marcus Feld|Marcus-Feld]], [[David Robertson|David-Robertson]]
-* Family: [[Pablo Cakewalk|Pablo-Cakewalk]], [[Leo Cakewalk|Leo-Cakewalk]]
-* Systems: [[FAMS|FAMS]]
+* Executive: [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]], [[Randi Mathias|Characters/Executive/Randi-Mathias]], [[High Chancellor|Characters/Executive/High-Chancellor]]
+* Operations: [[Elena Voss|Characters/Operations/Elena-Voss]], [[Marcus Feld|Characters/Operations/Marcus-Feld]], [[David Robertson|Characters/Operations/David-Robertson]]
+* Family: [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]], [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]]
+* Systems: [[Characters/Systems/FAMS|FAMS]]
 
 ## Featured article
 

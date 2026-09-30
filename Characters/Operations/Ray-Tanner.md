@@ -23,9 +23,9 @@ Professional under pressure, barely. Follows protocol on the radio while visibly
 
 ## Relationships
 
-* [[David Robertson|David-Robertson]] — Senior scientist who took charge of the scene
-* [[Clyde Harry|Clyde-Harry]] — Incident subject
-* [[Patrick Anderson|Patrick-Anderson]] — Present at the scene, elbowed mid laugh
+* [[David Robertson|Characters/Operations/David-Robertson]] — Senior scientist who took charge of the scene
+* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Incident subject
+* [[Patrick Anderson|Characters/Operations/Patrick-Anderson]] — Present at the scene, elbowed mid laugh
 
 ## Appearances
 

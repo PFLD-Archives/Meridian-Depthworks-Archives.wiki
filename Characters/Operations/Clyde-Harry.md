@@ -27,8 +27,8 @@ Shy, quiet, lets his work speak for itself. Not one for small talk or workplace 
 
 ## Relationships
 
-* [[David Robertson|David-Robertson]] — Close friend, bonded over quiet competence
-* [[Randi Mathias|Randi-Mathias]] — Site Director
+* [[David Robertson|Characters/Operations/David-Robertson]] — Close friend, bonded over quiet competence
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Site Director
 
 ## Appearances
 

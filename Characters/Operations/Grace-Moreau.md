@@ -19,9 +19,9 @@ She was transported to the hospital in extremely critical condition. No further 
 
 ## Relationships
 
-* [[Daniel Okafor|Daniel-Okafor]] — Fellow ejection team member
-* [[Tom Beckett|Tom-Beckett]] — Fellow ejection team member
-* [[Ana Kovac|Ana-Kovac]] — Fellow ejection team member
+* [[Daniel Okafor|Characters/Operations/Daniel-Okafor]] — Fellow ejection team member
+* [[Tom Beckett|Characters/Operations/Tom-Beckett]] — Fellow ejection team member
+* [[Ana Kovac|Characters/Operations/Ana-Kovac]] — Fellow ejection team member
 
 ## Appearances
 

@@ -27,8 +27,8 @@ Annoying, prank-oriented, antagonistic toward colleagues. Pushes boundaries and 
 
 ## Relationships
 
-* [[David Robertson|David-Robertson]] — Prank target turned physical adversary; Robertson won their fight
-* [[Randi Mathias|Randi-Mathias]] — Site Director
+* [[David Robertson|Characters/Operations/David-Robertson]] — Prank target turned physical adversary; Robertson won their fight
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Site Director
 
 ## Appearances
 

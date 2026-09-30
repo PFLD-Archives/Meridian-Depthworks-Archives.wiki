@@ -21,9 +21,9 @@ Loud, funny, first to turn a slow shift into a show. Means no harm and causes pl
 
 ## Relationships
 
-* [[Joey Park|Joey-Park]] — Reenactment partner
-* [[Clyde Harry|Clyde-Harry]] — Unwitting inspiration
-* [[David Robertson|David-Robertson]] — Senior scientist, relayed the story upward
+* [[Joey Park|Characters/Operations/Joey-Park]] — Reenactment partner
+* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Unwitting inspiration
+* [[David Robertson|Characters/Operations/David-Robertson]] — Senior scientist, relayed the story upward
 
 ## Appearances
 

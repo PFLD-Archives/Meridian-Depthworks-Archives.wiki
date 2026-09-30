@@ -19,9 +19,9 @@ He was transported to the hospital in extremely critical condition. No further r
 
 ## Relationships
 
-* [[Daniel Okafor|Daniel-Okafor]] — Fellow ejection team member
-* [[Grace Moreau|Grace-Moreau]] — Fellow ejection team member
-* [[Ana Kovac|Ana-Kovac]] — Fellow ejection team member
+* [[Daniel Okafor|Characters/Operations/Daniel-Okafor]] — Fellow ejection team member
+* [[Grace Moreau|Characters/Operations/Grace-Moreau]] — Fellow ejection team member
+* [[Ana Kovac|Characters/Operations/Ana-Kovac]] — Fellow ejection team member
 
 ## Appearances
 

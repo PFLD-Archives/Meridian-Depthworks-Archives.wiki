@@ -6,7 +6,7 @@ Chronology of dated references with placement for undated technical doctrine.
 |---|---|---|
 | 1936 | Parafield Corp founded as woodworking company, pivots to science after Northminster salt mine discovery | [[Parafield Corp]] |
 | 1950s | Meridian Scientific Centre renamed Meridian Depthworks Centre | [[Meridian Depthworks Centre]] |
-| 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Batista Cakewalk|Batista-Cakewalk]] |
+| 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] |
 | 82 | Sector D collapse, wing decertified | `VITALS-MEETING-001` |
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
 | April 14 1986 | Parliament sanction, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
@@ -21,11 +21,11 @@ Chronology of dated references with placement for undated technical doctrine.
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | `LOGS/2019/10-14/FAMS-Thorne-Confrontation.md` (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | `LOGS/2019/11-12/FAMS-Java-Confrontation.md` (draft) |
 | November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | `LOGS/2023/11-14/FAMS-Open-Source-Discovery.md` (draft) |
-| 2024 | Clyde Harry dies in car accident | [[Clyde-Harry|Clyde Harry]] |
-| 2055 | David Robertson dies of brain tumors | [[David Robertson|David-Robertson]] |
-| 2063 | Randi Mathias dies of heart complications | [[Randi Mathias|Randi-Mathias]] |
-| 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Pablo Cakewalk|Pablo-Cakewalk]] |
-| 2019 | Patrick Anderson murdered by gunshot wound to the head | [[Patrick-Anderson|Patrick Anderson]] |
+| 2024 | Clyde Harry dies in car accident | [[Characters/Operations/Clyde-Harry|Clyde Harry]] |
+| 2055 | David Robertson dies of brain tumors | [[David Robertson|Characters/Operations/David-Robertson]] |
+| 2063 | Randi Mathias dies of heart complications | [[Randi Mathias|Characters/Executive/Randi-Mathias]] |
+| 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] |
+| 2019 | Patrick Anderson murdered by gunshot wound to the head | [[Characters/Operations/Patrick-Anderson|Patrick Anderson]] |
 | Ongoing | C-2500 operations, SOP ignitions, Acheron readiness, override drills | `PSI-SOP-B-REAC`, `PSI-C2500-SPEC-68` |
 
 ## Notes

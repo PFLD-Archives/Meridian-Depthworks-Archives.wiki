@@ -54,11 +54,11 @@ Post 2018 he shows initiative beyond his assigned scope. Self patching, self dep
 
 ## Relationships
 
-* [[Batista Cakewalk|Batista-Cakewalk]] — Commander
-* [[Randi Mathias|Randi-Mathias]] — Operations partner
+* [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] — Commander
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Operations partner
 * Reactor Operations staff — Supervised operators
-* [[Leo Cakewalk|Leo-Cakewalk]] — Protectee
-* [[Aris Thorne|Aris-Thorne]] — Engineer who discovered patch set 4.19 and defended it to Corporate
+* [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Protectee
+* [[Aris Thorne|Characters/Operations/Aris-Thorne]] — Engineer who discovered patch set 4.19 and defended it to Corporate
 
 ## Appearances
 

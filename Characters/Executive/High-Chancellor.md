@@ -48,10 +48,10 @@ The High Chancellor's office maintains active surveillance and interest in Paraf
 
 ## Relationships
 
-* [[Batista Cakewalk|Batista-Cakewalk]] — Grantee and warned party; respects lineage but wary of unchecked power
-* [[Leo Cakewalk|Leo-Cakewalk]] — Recognized citizen with succession rights
-* [[Randi Mathias|Randi-Mathias]] — Implementing officer for facility-level compliance
-* [[Pablo Cakewalk|Pablo-Cakewalk]] — Tolerated asset; HSDR-1000 incident noted but not acted upon
+* [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] — Grantee and warned party; respects lineage but wary of unchecked power
+* [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Recognized citizen with succession rights
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Implementing officer for facility-level compliance
+* [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] — Tolerated asset; HSDR-1000 incident noted but not acted upon
 * [[F.A.M.S.|Sys-FAMS]] — Monitored system; Parliament aware of its growing autonomy
 * [[Parliament]] — Legislative body the High Chancellor heads
 

@@ -23,9 +23,9 @@ Calm under pressure by all accounts. Took charge of a suicide procedure without 
 
 ## Relationships
 
-* [[Grace Moreau|Grace-Moreau]] — Fellow ejection team member
-* [[Tom Beckett|Tom-Beckett]] — Fellow ejection team member
-* [[Ana Kovac|Ana-Kovac]] — Fellow ejection team member
+* [[Grace Moreau|Characters/Operations/Grace-Moreau]] — Fellow ejection team member
+* [[Tom Beckett|Characters/Operations/Tom-Beckett]] — Fellow ejection team member
+* [[Ana Kovac|Characters/Operations/Ana-Kovac]] — Fellow ejection team member
 
 ## Appearances
 

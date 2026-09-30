@@ -44,11 +44,11 @@ Precise and procedural in reactor contexts. Exhausted and self questioning in pr
 
 ## Relationships
 
-* [[Randi Mathias|Randi-Mathias]] — Site Director and principal check on authority
-* [[Pablo Cakewalk|Pablo-Cakewalk]] — Brother and unauthorized researcher
-* [[David Robertson|David-Robertson]] — Early confidant for care logistics
-* [[FAMS|FAMS]] — Operational system for containment and secrecy
-* [[Leo Cakewalk|Leo-Cakewalk]] — Son and Vitals survivor
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Site Director and principal check on authority
+* [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] — Brother and unauthorized researcher
+* [[David Robertson|Characters/Operations/David-Robertson]] — Early confidant for care logistics
+* [[Characters/Systems/FAMS|FAMS]] — Operational system for containment and secrecy
+* [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Son and Vitals survivor
 
 ## Appearances
 

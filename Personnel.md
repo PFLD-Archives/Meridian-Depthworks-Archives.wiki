@@ -6,28 +6,28 @@ Full employee roster for Meridian Depthworks Centre. Major figures have solo pag
 
 The four personnel who manually ejected the fuel cells during the October 1987 Thermal Runaway. All four were hospitalized in critical condition. No further records recovered.
 
-* [[Daniel Okafor|Daniel-Okafor]] — Shift supervisor, ejection team
-* [[Grace Moreau|Grace-Moreau]] — R:O engineer, fuel systems, ejection team
-* [[Tom Beckett|Tom-Beckett]] — R:O engineer, ejection team
-* [[Ana Kovac|Ana-Kovac]] — Fuel systems technician, ejection team
+* [[Daniel Okafor|Characters/Operations/Daniel-Okafor]] — Shift supervisor, ejection team
+* [[Grace Moreau|Characters/Operations/Grace-Moreau]] — R:O engineer, fuel systems, ejection team
+* [[Tom Beckett|Characters/Operations/Tom-Beckett]] — R:O engineer, ejection team
+* [[Ana Kovac|Characters/Operations/Ana-Kovac]] — Fuel systems technician, ejection team
 
 ## Mess hall duo
 
-* [[Danny Kim|Danny-Kim]] — Maintenance technician, played Clyde in the reenactment
-* [[Joey Park|Joey-Park]] — Maintenance technician, played David in the reenactment
+* [[Danny Kim|Characters/Operations/Danny-Kim]] — Maintenance technician, played Clyde in the reenactment
+* [[Joey Park|Characters/Operations/Joey-Park]] — Maintenance technician, played David in the reenactment
 
 ## Command and operations
 
-* [[Batista Cakewalk|Batista-Cakewalk]] — CEO / Prime Minister
-* [[Randi Mathias|Randi-Mathias]] — Site Director
-* [[Elena Voss|Elena-Voss]] — Senior physicist
-* [[Marcus Feld|Marcus-Feld]] — Materials engineer
-* [[David Robertson|David-Robertson]] — Senior scientist, R:O supervisor
-* [[Aris Thorne|Aris-Thorne]] — Computer engineer
-* [[Ruby Roberson|Ruby-Roberson]] — Supervisor
-* [[Clyde Harry|Clyde-Harry]] — Scientist, partial R:O
-* [[Patrick Anderson|Patrick-Anderson]] — P.S.O personnel
-* [[Ray Tanner|Ray-Tanner]] — P.S.O officer, Sector B
+* [[Batista Cakewalk|Characters/Executive/Batista-Cakewalk]] — CEO / Prime Minister
+* [[Randi Mathias|Characters/Executive/Randi-Mathias]] — Site Director
+* [[Elena Voss|Characters/Operations/Elena-Voss]] — Senior physicist
+* [[Marcus Feld|Characters/Operations/Marcus-Feld]] — Materials engineer
+* [[David Robertson|Characters/Operations/David-Robertson]] — Senior scientist, R:O supervisor
+* [[Aris Thorne|Characters/Operations/Aris-Thorne]] — Computer engineer
+* [[Ruby Roberson|Characters/Operations/Ruby-Roberson]] — Supervisor
+* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Scientist, partial R:O
+* [[Patrick Anderson|Characters/Operations/Patrick-Anderson]] — P.S.O personnel
+* [[Ray Tanner|Characters/Operations/Ray-Tanner]] — P.S.O officer, Sector B
 
 ## Security
 
@@ -51,9 +51,9 @@ The four personnel who manually ejected the fuel cells during the October 1987 T
 
 ## Family and systems
 
-* [[Pablo Cakewalk|Pablo-Cakewalk]] — Independent research
-* [[Leo Cakewalk|Leo-Cakewalk]] — Vitals survivor
-* [[FAMS|FAMS]] — Facility AI
+* [[Pablo Cakewalk|Characters/Family/Pablo-Cakewalk]] — Independent research
+* [[Leo Cakewalk|Characters/Family/Leo-Cakewalk]] — Vitals survivor
+* [[Characters/Systems/FAMS|FAMS]] — Facility AI
 
 See [[Key Figures]] for the quick roster and [[Timeline]] for service dates.
 

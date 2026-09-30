@@ -21,9 +21,9 @@ Quick, theatrical, impossible to keep a straight face around. The Robertson to K
 
 ## Relationships
 
-* [[Danny Kim|Danny-Kim]] — Reenactment partner
-* [[Clyde Harry|Clyde-Harry]] — Unwitting inspiration
-* [[David Robertson|David-Robertson]] — Played him in the reenactment, to mixed reviews
+* [[Danny Kim|Characters/Operations/Danny-Kim]] — Reenactment partner
+* [[Clyde Harry|Characters/Operations/Clyde-Harry]] — Unwitting inspiration
+* [[David Robertson|Characters/Operations/David-Robertson]] — Played him in the reenactment, to mixed reviews
 
 ## Appearances
 
