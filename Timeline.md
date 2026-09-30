@@ -16,7 +16,7 @@ Chronology of dated references with placement for undated technical doctrine.
 | 2018 | Facility reopens, F.A.M.S. returns, reviews servers and 87 causes, begins self directed upgrades | F.A.M.S. file |
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[Logs/FAMS-Thorne-Confrontation]] (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[Logs/FAMS-Java-Confrontation]] (draft) |
-| November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[Logs/FAMS-OpenSource-Discovery]] (draft) |
+| November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[Logs/FAMS-Open-Source-Discovery]] (draft) |
 | 2055 | David Robertson dies of brain tumors | [[Characters/Operations/David-Robertson\|David Robertson]] |
 | 2063 | Randi Mathias dies of heart complications | [[Characters/Executive/Randi-Mathias\|Randi Mathias]] |
 | 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Characters/Family/Pablo-Cakewalk\|Pablo Cakewalk]] |
@@ -34,6 +34,6 @@ Chronology of dated references with placement for undated technical doctrine.
 * Vitals era: `VITALS-INITIATIVE`, `VITALS-DEEP-LOG`, `VITAL-CRITICAL-092`, `VITAL-AFTERMATH-09`, `AGREEMENT-MAIL`
 * Runaway era: `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001`
 * Demo era: `HSDR-1000-LOG`, `HSDR-DEMO-TRANSCRIPT`
-* Return era: F.A.M.S. file, [[Logs/FAMS-Thorne-Confrontation]], [[Logs/FAMS-Java-Confrontation]], [[Logs/FAMS-OpenSource-Discovery]]
+* Return era: F.A.M.S. file, [[Logs/FAMS-Thorne-Confrontation]], [[Logs/FAMS-Java-Confrontation]], [[Logs/FAMS-Open-Source-Discovery]]
 
 [[Categories/Chronology|Category: Chronology]]

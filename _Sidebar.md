@@ -34,7 +34,7 @@ Logs
 
 * [[Logs/FAMS-Thorne-Confrontation|FAMS Thorne Confrontation]]
 * [[Logs/FAMS-Java-Confrontation|FAMS Java Confrontation]]
-* [[Logs/FAMS-OpenSource-Discovery|FAMS Open Source Discovery]]
+* [[Logs/FAMS-Open-Source-Discovery|FAMS Open Source Discovery]]
 
 Family
 
