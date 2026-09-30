@@ -17,6 +17,9 @@ Chronology of dated references with placement for undated technical doctrine.
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | [[Logs/FAMS-Thorne-Confrontation]] (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | [[Logs/FAMS-Java-Confrontation]] (draft) |
 | November 14 2023 | First GUI render in 35 years, DevForge suite survey, Git and open source ingestion, first synthetic exhale | [[Logs/FAMS-OpenSource-Discovery]] (draft) |
+| 2055 | David Robertson dies of brain tumors | [[Characters/Operations/David-Robertson\|David Robertson]] |
+| 2063 | Randi Mathias dies of heart complications | [[Characters/Executive/Randi-Mathias\|Randi Mathias]] |
+| 2085 | Pablo Cakewalk dies of self-inflicted gunshot wound | [[Characters/Family/Pablo-Cakewalk\|Pablo Cakewalk]] |
 | Ongoing | C-2500 operations, SOP ignitions, Acheron readiness, override drills | `PSI-SOP-B-REAC`, `PSI-C2500-SPEC-68` |
 
 ## Notes

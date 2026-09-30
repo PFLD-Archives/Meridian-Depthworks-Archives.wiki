@@ -1,21 +1,25 @@
 # Randi Mathias
 
-**Randi Mathias** is Site Director of Meridian Depthworks and principal operations liaison between reactor staff, executive leadership, and Parliament.
+**Randi Mathias** (1975 to 2063) was Site Director of Meridian Depthworks and principal operations liaison between reactor staff, executive leadership, and Parliament.
 
 | Randi Mathias | |
 |---|---|
 | **Full name** | Randi Mathias |
+| **Lifespan** | 1975 to 2063 |
 | **Affiliation** | Parafield Scientific Innovators |
 | **Occupation** | Site Director, Meridian Depthworks |
 | **Location** | Sector C, Sector D (as assigned) |
-| **Status** | Active |
+| **Education** | Stanford University, Masters in Business and Administration, Bachelors in Communications |
+| **Status** | Deceased, heart complications (2063) |
 | **First appearance** | `VITALS-MEETING-001` |
 
 ## Biography
 
-Mathias administers sector readiness, staffing, security protocol, and emergency response. During the Vitals disclosure, Mathias rewrote eighty four security protocols to protect the Sector D nursery and coordinated Parliament paperwork following sanction.
+Mathias administered sector readiness, staffing, security protocol, and emergency response. During the Vitals disclosure, Mathias rewrote eighty four security protocols to protect the Sector D nursery and coordinated Parliament paperwork following sanction.
 
 Mathias was present for the Sector D reveal, the Sector C confrontation recorded as `VITAL-CRITICAL-092`, and the reconciliation recorded as `VITAL-AFTERMATH-09`. In the latter, Mathias secured agreement that Batista would holster his sidearm and submit to legal process, under threat of resignation with reactor blueprints.
+
+Mathias died in 2063 from complications with his heart.
 
 ## Personality
 

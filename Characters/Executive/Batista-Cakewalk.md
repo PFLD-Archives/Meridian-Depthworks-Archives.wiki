@@ -5,6 +5,7 @@
 | Batista Nigel Cakewalk | |
 |---|---|
 | **Full name** | Batista Nigel Cakewalk (born Theodore Needlemouse) |
+| **Aliases** | Bat, Nigel, Theodore Needlemouse, The Orange Man |
 | **Affiliation** | Parafield Corp, Parafield Scientific Innovators, United Columbus Parliament |
 | **Occupation** | CEO, Prime Minister, Project Synthetic lead, Vitals lead |
 | **Location** | Meridian Depthworks Centre, Sector C / Sector D |
