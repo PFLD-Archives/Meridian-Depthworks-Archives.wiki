@@ -37,6 +37,7 @@ Direct, dry, procedure oriented. Communicates risk in legal and operational term
 * `VITALS-MEETING-001`
 * `VITAL-CRITICAL-092`
 * `VITAL-AFTERMATH-09`
+* `LOGS/1987/10-13/PSI-EJECT-1987-1013-TARTARUS.md` (in main repo)
 * Referenced in `PSI-EMERGENCY-B-87` (override doctrine)
 
 ## Trivia

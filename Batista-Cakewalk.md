@@ -59,6 +59,7 @@ Precise and procedural in reactor contexts. Exhausted and self questioning in pr
 * `VITAL-AFTERMATH-09`
 * `AGREEMENT-MAIL` (recipient)
 * `HSDR-DEMO-TRANSCRIPT` (`PSI-HSDR-DEMO-01`)
+* `LOGS/1987/10-13/PSI-EJECT-1987-1013-TARTARUS.md` (in main repo)
 
 ## Trivia
 

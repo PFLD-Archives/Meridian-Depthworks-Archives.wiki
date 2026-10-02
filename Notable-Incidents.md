@@ -14,6 +14,7 @@ A running collection of the small, strange, and often unexplained details buried
 * The incident was later reenacted in the mess hall. **Danny Kim** played Clyde, reportedly by unanimous casting decision. **Joey Park** played David Robertson, who was not flattered.
 * **Lena Fischer** kept the infirmary running for 72 straight hours during the evacuation. **Paul Adeyemi** worked the same stretch alongside her.
 * **Nina Petrova's** annotated STI printouts from that October are still used in training today.
+* The shockwave from the ejection was felt all the way down in Tartarus. **Batista Cakewalk** was there when it hit, and his Kanji tail puffed out from irritation when he shut **Patrick Anderson** up. See `LOGS/1987/10-13/PSI-EJECT-1987-1013-TARTARUS.md`.
 * **Daniel Okafor** is one of four unnamed heroes from the original news report, identified here only by facility roster cross-reference.
 * **Ray Tanner** misspelled "headpiece" three different ways in his incident report, per Batista's own later reading of it.
 * **Dana Whitfield** once asked if Patrick put Tanner up to it. Patrick had, in a sense, nothing to do with it.
