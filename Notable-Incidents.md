@@ -6,8 +6,8 @@ A running collection of the small, strange, and often unexplained details buried
 
 ## 1987
 
-* **Clyde Harry** was caught wearing a maid outfit in Meridian. See `1987/06-15/PSI-SEC-1987-0615.md`.
-* He was called into Batista's office three days later. No disciplinary action was taken, he was allowed to keep the outfit. See `1987/06-18/PSI-MEET-1987-0618.md`.
+* **Clyde Harry** was caught wearing a maid outfit in Meridian. See `LOGS/1987/06-15/PSI-SEC-1987-0615.md`.
+* He was called into Batista's office three days later. No disciplinary action was taken, he was allowed to keep the outfit. See `LOGS/1987/06-18/PSI-MEET-1987-0618.md`.
 * **Carl Boone** filed three separate equipment reports about a missing mop around the same period. All three were denied for lack of evidence. The evidence was in Clyde's hands.
 * **Alan Reyes** is the only person in the facility Clyde talks to voluntarily. Make of that what you will.
 * **Rosa Jimenez** watched the first performance from the kitchen door. She did not intervene. She laughed too hard to intervene.

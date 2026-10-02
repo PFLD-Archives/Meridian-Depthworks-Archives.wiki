@@ -10,7 +10,7 @@
 | **Location** | Sector B |
 | **Education** | Bachelors in Mechanical Engineering, Masters in Nuclear Plant Operations, International Columbus University |
 | **Status** | Critical (1987), fate unrecorded |
-| **First appearance** | `1987/10-18/Log-MDC-Meltdown-News.md` |
+| **First appearance** | `LOGS/1987/10-13/PSI-SCRAM-1987-1013.md` |
 
 ## Biography
 
@@ -32,7 +32,9 @@ Calm under pressure by all accounts. Ran drills the way he ran emergencies: coun
 
 ## Appearances
 
-* `1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
+* `LOGS/1987/10-13/PSI-SCRAM-1987-1013.md` (in main repo)
+* `LOGS/1987/10-13/PSI-EJECT-1987-1013.md` (in main repo)
+* `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
 
 ## Trivia
 
