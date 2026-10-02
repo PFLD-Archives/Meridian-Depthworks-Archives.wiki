@@ -32,8 +32,6 @@ Fast, funny, first to volunteer. Treated fuel handling like a craft and kept per
 
 ## Appearances
 
-* `LOGS/1987/10-13/PSI-SCRAM-1987-1013.md` (in main repo)
-* `LOGS/1987/10-13/PSI-EJECT-1987-1013.md` (in main repo)
-* `LOGS/1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
+* `1987/10-18/Log-MDC-Meltdown-News.md` (in main repo)
 
 [[Cat-Characters]] [[Cat-Operations]]

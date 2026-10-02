@@ -11,8 +11,6 @@ Chronology of dated references with placement for undated technical doctrine.
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
 | April 14 1986 | Parliament sanction, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
 | 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save by Okafor, Moreau, Beckett and Kovac; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
-| October 13 1987, 14:12 | Failed SCRAM attempt, baffle three jam, Code Red, evacuation | `LOGS/1987/10-13/PSI-SCRAM-1987-1013.md` (in main repo) |
-| October 13 1987, 14:14 | Manual interior ejection by hand, F.A.M.S. crash from EMI | `LOGS/1987/10-13/PSI-EJECT-1987-1013.md` (in main repo) |
 | June 15 1987 | Clyde Harry caught in maid outfit in Sector B break room | `1987/06-15/PSI-SEC-1987-0615.md` (in main repo) |
 | June 18 1987 | Batista meets Clyde, no disciplinary action, outfit kept | `1987/06-18/PSI-MEET-1987-0618.md` (in main repo) |
 | Post 87, undated | HSDR demonstration, eleven second fire, HSDR-INC-001, teardown ordered | `HSDR-DEMO-TRANSCRIPT` |
