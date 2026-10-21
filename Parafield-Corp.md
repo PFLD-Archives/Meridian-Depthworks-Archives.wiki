@@ -6,7 +6,7 @@
 |---|---|
 | **Full name** | Parafield Scientific Innovators |
 | **Type** | Private research corporation |
-| **Founded** | 1936 |
+| **Founded** | 1890s (as Parafield Woodworks); renamed 1936 |
 | **Headquarters** | Meridian, Northminster |
 | **CEO** | [[Batista Cakewalk|Batista-Cakewalk]] |
 | **Subsidiaries** | [[Meridian Depthworks Centre]] |
@@ -14,9 +14,9 @@
 
 ## History
 
-### Founding and pivot (1936)
+### Founding and pivot (1890s, 1936)
 
-Parafield was founded in 1936 as a woodworking company. The pivot to scientific research came after the discovery of a substantial salt mine beneath the Meridian city of Northminster. The deposit offered both a stable subterranean workspace and a strategic resource, and the company shifted its focus to science without dropping its original trade.
+Parafield was founded in the 1890s as **Parafield Woodworks**, a woodworking company. In 1936 it was renamed Parafield Scientific Innovators. The pivot to scientific research came after the discovery of a substantial salt mine beneath the Meridian city of Northminster, and from Batista Cakewalk's interest in science and technology. The deposit offered both a stable subterranean workspace and a strategic resource, and the company shifted its focus to science without dropping its original trade. By the Second World War Parafield was the nation's best source of military weapons.
 
 Woodworking was later brought back as an active division. The craft performed well enough that it became one of the funding pillars for the government organization, bankrolling the scientific side while the salt mine site developed.
 

@@ -4,8 +4,16 @@ Chronology of dated references with placement for undated technical doctrine.
 
 | Date | Event | Sources |
 |---|---|---|
-| 1936 | Parafield Corp founded as woodworking company, pivots to science after Northminster salt mine discovery | [[Parafield Corp]] |
+| 1612 | The Meridian Commonwealth established, one of several Kanji states and the one that endures | [[Government of United Columbus|Government-of-United-Columbus]] |
+| 1789 | Commonwealth becomes the People's Union of Meridia, the authoritarian Old Regime, ruled by the General Revolutionary Committee | [[Government of United Columbus|Government-of-United-Columbus]] |
+| 1881 | Batista's grandfather Columbus Needlemouse takes over, builds the democratic balance, state renamed United Columbus | [[Government of United Columbus|Government-of-United-Columbus]] |
+| 1890s | Parafield Woodworks founded | [[Parafield Corp]] |
+| 1910s | Batista Cakewalk (then Theodore Needlemouse) becomes Prime Minister after his grandfather's death | [[Government of United Columbus|Government-of-United-Columbus]] |
+| 1914 to 1918 | First World War. United Columbus stays neutral. G.R.C. drains and sabotages Germany from within | [[General Revolutionary Committee|General-Revolutionary-Committee]] |
+| 1936 | Parafield Woodworks renamed Parafield Scientific Innovators, pivots to science after Northminster salt mine discovery | [[Parafield Corp]] |
+| 1939 to 1945 | Second World War. G.R.C. kidnaps and tortures Batista. Allies rescue him. He kills 95 percent of the G.R.C. Parliament votes to join the war in force | [[General Revolutionary Committee|General-Revolutionary-Committee]] |
 | 1950s | Meridian Scientific Centre renamed Meridian Depthworks Centre | [[Meridian Depthworks Centre]] |
+| 1967 | Parafield builds the Synthetic Fusion Reactor and becomes the national energy leader | [[Parafield Corp]] |
 | 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Batista Cakewalk|Batista-Cakewalk]] |
 | 82 | Sector D collapse, wing decertified | `VITALS-MEETING-001` |
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
