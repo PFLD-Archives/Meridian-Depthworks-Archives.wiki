@@ -6,8 +6,8 @@ The **Parliament of United Columbus** is the legislative body of the United Colu
 |---|---|
 | **Type** | Legislative body |
 | **Jurisdiction** | United Columbus |
-| **Head** | [[High Chancellor|High-Chancellor]] |
-| **Judicial counterpart** | [[High Court|High Court]] (the Council), presided over by the same office |
+| **Head** | [[High Chancellor\|High-Chancellor]] |
+| **Judicial counterpart** | [[High Court\|High Court]] (the Council), presided over by the same office |
 | **Oversight** | Parafield Corp, Meridian Depthworks Centre |
 | **Status** | Active |
 

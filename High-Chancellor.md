@@ -5,7 +5,7 @@ The **High Chancellor** is the office head of the Parliament of United Columbus,
 | High Chancellor | |
 |---|---|
 | **Title** | High Chancellor |
-| **Affiliation** | Parliament of United Columbus; [[High Court|High Court]] |
+| **Affiliation** | Parliament of United Columbus; [[High Court\|High Court]] |
 | **Second capacity** | Chief Justice of the High Court (the Council) |
 | **Function** | Legislative oversight, sanction authority, constitutional review, constitutional check on executive power |
 | **Status** | Active |

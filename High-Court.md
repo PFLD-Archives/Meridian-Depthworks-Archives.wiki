@@ -7,7 +7,7 @@ The **High Court** of United Columbus is the country's supreme and constitutiona
 | **Common name** | The Council |
 | **Type** | Supreme and constitutional court |
 | **Jurisdiction** | United Columbus |
-| **Presided over by** | [[High Chancellor|High-Chancellor]] |
+| **Presided over by** | [[High Chancellor\|High-Chancellor]] |
 | **Function** | Constitutional review, special decrees, compulsion of disclosure |
 | **Established** | 1881, by Columbus Needlemouse |
 | **Status** | Active |

@@ -8,12 +8,12 @@ United Columbus is a **parliamentary republic with a dominant executive**. Its i
 |---|---|
 | **Type** | Parliamentary republic, strong executive |
 | **Flag** | Orange sunburst field carrying the navy-and-cream national seal |
-| **Head of government** | Prime Minister [[Batista Cakewalk|Batista-Cakewalk]] (in office since the 1910s) |
-| **Legislature** | [[Parliament]], led by the [[High Chancellor|High-Chancellor]] |
-| **Judiciary** | [[High Court|High Court]] (the Council), presided over by the same office |
+| **Head of government** | Prime Minister [[Batista Cakewalk\|Batista-Cakewalk]] (in office since the 1910s) |
+| **Legislature** | [[Parliament]], led by the [[High Chancellor\|High-Chancellor]] |
+| **Judiciary** | [[High Court\|High Court]] (the Council), presided over by the same office |
 | **Elections** | TBA |
 | **Classification** | Democratic constitutional state under extreme security strain |
-| **Economic backbone** | [[Parafield Corp|Parafield-Corp]] (about 80 percent of national power) |
+| **Economic backbone** | [[Parafield Corp\|Parafield-Corp]] (about 80 percent of national power) |
 
 ## Overview
 

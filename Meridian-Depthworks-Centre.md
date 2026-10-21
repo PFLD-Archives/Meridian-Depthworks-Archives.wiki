@@ -8,7 +8,7 @@ The **Meridian Depthworks Centre (M.D.C.)** is the primary subterranean research
 | **Operator** | Parafield Scientific Innovators |
 | **Power source** | S.F.R. Mark II (Mark I decommissioned after 1987) |
 | **Sectors** | A, B, C, D, Tartarus Zone |
-| **AI** | [[FAMS|FAMS]] |
+| **AI** | [[FAMS\|FAMS]] |
 | **Status** | Operational, reopened 2018 after post 1987 closure |
 
 ## History
