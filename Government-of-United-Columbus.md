@@ -21,11 +21,11 @@ Batista Cakewalk is both Prime Minister and CEO of Parafield Corp. Parliament is
 
 ## Flags of the state
 
-| State | Flag | Description |
-|---|---|---|
-| **Meridian Commonwealth** (1612–1789) | <img src="Assets/flag_mc.png" width="220" alt="Flag of the Meridian Commonwealth"> | Navy field divided by a cream cross, with an orange sun disc at the centre |
-| **People's Union of Meridia** (1789–1881) | <img src="Assets/regime-people-union-of-meridia.png" width="220" alt="Flag of the People's Union of Meridia"> | Red field with gold trim, black hoist band and a hexagonal star device |
-| **United Columbus** (1881–present) | <img src="Assets/United-Columbus-Flag.png" width="220" alt="Flag of United Columbus"> | Orange sunburst field with the navy-and-cream national seal |
+| State | Flag | Description                                                            |
+|---|---|------------------------------------------------------------------------|
+| **Meridian Commonwealth** (1612–1789) | <img src="Assets/flag_mc.png" width="220" alt="Flag of the Meridian Commonwealth"> | Navy field divided by a cream cross, with an orange sun disc     |
+| **People's Union of Meridia** (1789–1881) | <img src="Assets/regime-people-union-of-meridia.png" width="220" alt="Flag of the People's Union of Meridia"> | Red field with gold trim, black hoist band and a hexagonal section with a star |
+| **United Columbus** (1881–present) | <img src="Assets/United-Columbus-Flag.png" width="220" alt="Flag of United Columbus"> | Orange sunburst field with the navy-and-cream national seal            |
 
 ## Checks and balances
 
