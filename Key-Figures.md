@@ -23,7 +23,7 @@ This page is the quick roster. Solo profiles live in the Characters folder with 
 
 ## Batista Nigel Cakewalk
 
-CEO of Parafield Corp, Prime Minister of United Columbus, project lead for Vitals, architect of the S.F.R. program. Born Theodore Needlemouse, legally changed in the 1970s. Holds three PhDs from International Columbus University: High-Energy Nuclear Physics, Systems Engineering, and Synthetic Biology with Genetic Engineering.
+CEO of Parafield Corp, Prime Minister of United Columbus, project lead for Vitals, architect of the S.F.R. program. Born June 9, 1880 as Theodore Needlemouse, legally changed in the 1970s. Holds three PhDs from International Columbus University: High-Energy Nuclear Physics, Systems Engineering, and Synthetic Biology with Genetic Engineering.
 
 Control on paper, control under strain on tape. Precise in reactor files, exhausted and tender in Sector D, frightening in the critical recording, humble in the aftermath. The gap between his public voice and his deep log is the character.
 
