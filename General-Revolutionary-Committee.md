@@ -15,7 +15,7 @@ The **General Revolutionary Committee (G.R.C.)** was the ruling body of the auth
 
 ### The Old Regime
 
-From 1789 the G.R.C. governed the People's Union of Meridia as its single ruling committee. When Columbus Needlemouse overthrew the Old Regime in 1881 and built the democratic balance, the committee lost power. Loyalists and defectors fled abroad and kept the name. See [[Government of United Columbus|Government-of-United-Columbus]].
+From 1789 the G.R.C. governed the People's Union of Meridia as its single ruling committee. When Columbus Needlemouse overthrew the Old Regime in 1881 and built the democratic balance, the committee lost power. Loyalists and defectors fled abroad and kept the name. The new state's counterweight, the [[High Court|High Court]], was deliberately called the Council so that it could not be confused with the committee it replaced. See [[Government of United Columbus|Government-of-United-Columbus]].
 
 ### First World War
 

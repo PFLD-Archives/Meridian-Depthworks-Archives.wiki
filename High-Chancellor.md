@@ -1,12 +1,13 @@
 # High Chancellor
 
-The **High Chancellor** is the office head of the Parliament of United Columbus, chief signatory of the Vitals sanction decree, and the leader of the legislative branch. The Prime Minister (currently Batista Cakewalk) holds the highest executive rank in United Columbus. The High Chancellor serves as the primary constitutional check on the Prime Minister's power, not a superior authority.
+The **High Chancellor** is the office head of the Parliament of United Columbus, chief signatory of the Vitals sanction decree, and the leader of the legislative branch. The same office presides over the [[High Court|High Court]], the Council, as its Chief Justice, which makes it the only office that sits in two branches at once. The Prime Minister (currently Batista Cakewalk) holds the highest executive rank in United Columbus. The High Chancellor serves as the primary constitutional check on the Prime Minister's power, not a superior authority.
 
 | High Chancellor | |
 |---|---|
 | **Title** | High Chancellor |
-| **Affiliation** | Parliament of United Columbus |
-| **Function** | Legislative oversight, sanction authority, constitutional check on executive power |
+| **Affiliation** | Parliament of United Columbus; [[High Court|High Court]] |
+| **Second capacity** | Chief Justice of the High Court (the Council) |
+| **Function** | Legislative oversight, sanction authority, constitutional review, constitutional check on executive power |
 | **Status** | Active |
 | **First appearance** | `AGREEMENT-MAIL` |
 
@@ -19,8 +20,17 @@ Key powers include:
 * **Sanction authority** — Can approve or block classified national projects (exercised in the 1986 Vitals sanction)
 * **Oversight hearings** — Can summon Parafield leadership to testify before Parliament
 * **Budget control** — Approves or restricts government funding to Parafield Corp
-* **Emergency powers** — Can invoke the High Court in cases of constitutional crisis
+* **Emergency powers** — Can convene the High Court in cases of constitutional crisis, in which the office also presides
 * **Public disclosure mandates** — Can require Parafield to publish environmental and safety data (exercised in the 1992 radiation log disclosures)
+* **Special decrees** — Can issue a decree of the Court directly, outside ordinary parliamentary process (exercised in the 1986 Vitals sanction)
+
+## The two hats
+
+The office is deliberately dual. As head of Parliament the Chancellor controls legislation, budget and oversight. As Chief Justice of the [[High Court|High Court]] the same office issues decrees, reviews executive acts, and sits as the constitutional check on the Prime Minister.
+
+The 1986 sanction letter is the proof: it is Parliament's correspondence in the Chancellor's name, and it carries a decree of the Court. See `AGREEMENT-MAIL`.
+
+The arrangement doubles the check on the executive and doubles the deadlock risk with it. The Chancellor can be overruled by the Prime Minister through Parliament, and by the Prime Minister through the Court, and the two bodies can tie each other up in a standoff that ends in public consultation and expert advisory opinion. See [[High Court|High-Court]] and [[Government of United Columbus|Government-of-United-Columbus]].
 
 ## Biography
 
@@ -54,6 +64,7 @@ The High Chancellor's office maintains active surveillance and interest in Paraf
 * [[Pablo Cakewalk|Pablo-Cakewalk]] — Tolerated asset; HSDR-1000 incident noted but not acted upon
 * [[F.A.M.S.|FAMS]] — Monitored system; Parliament aware of its growing autonomy
 * [[Parliament]] — Legislative body the High Chancellor heads
+* [[High Court|High-Court]] — The Council, presided over in a second capacity
 
 ## Appearances
 
@@ -66,5 +77,6 @@ The High Chancellor's office maintains active surveillance and interest in Paraf
 * Signs per libertas et unitatem under parliamentary guard seal.
 * The 1986 sanction letter is the only document in the archive where Parliament explicitly tells a Prime Minister to holster his weapon.
 * The 1992 disclosure mandate established the legal precedent that Parafield's operational data is subject to public transparency law when public safety is involved.
+* No holder of the office has ever been named in the archive. The title signs the decrees and the letters, the person does not.
 
 [[Cat-Characters]] [[Cat-Executive]] [[Cat-Parliament]]

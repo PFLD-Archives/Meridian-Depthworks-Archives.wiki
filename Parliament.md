@@ -7,6 +7,7 @@ The **Parliament of United Columbus** is the legislative body of the United Colu
 | **Type** | Legislative body |
 | **Jurisdiction** | United Columbus |
 | **Head** | [[High Chancellor|High-Chancellor]] |
+| **Judicial counterpart** | [[High Court|High Court]] (the Council), presided over by the same office |
 | **Oversight** | Parafield Corp, Meridian Depthworks Centre |
 | **Status** | Active |
 
@@ -14,12 +15,14 @@ The **Parliament of United Columbus** is the legislative body of the United Colu
 
 Parliament holds legislative authority over United Columbus, including budget approval, public disclosure mandates, and oversight hearings. While the Prime Minister controls the executive branch and Parafield Corp, Parliament serves as the primary constitutional check on executive power.
 
+The office that heads Parliament also presides over the [[High Court|High Court]], the Council, so legislative oversight and constitutional review run through the same seat. See [[High Chancellor|High-Chancellor]] and [[High Court|High-Court]].
+
 Key functions include:
 
 * **Legislation** — Writes and passes laws including the Bio-Ethics Act
 * **Oversight** — Holds hearings, summons witnesses, and mandates disclosure of operational data
 * **Budget control** — Approves or restricts government funding to Parafield Corp
-* **Emergency powers** — Can invoke the High Court in cases of constitutional crisis
+* **Emergency powers** — Can convene the High Court in cases of constitutional crisis, the office presiding over both bodies
 * **Sanction authority** — Can approve or block classified national projects
 
 ## History

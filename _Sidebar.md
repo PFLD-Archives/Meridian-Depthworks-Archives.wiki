@@ -6,6 +6,7 @@ Navigation
 
 * [[Parafield Corp]]
 * [[Parliament]]
+* [[High Court|High-Court]]
 * [[Government of United Columbus|Government-of-United-Columbus]]
 * [[General Revolutionary Committee|General-Revolutionary-Committee]]
 * [[Meridian Depthworks Centre]]

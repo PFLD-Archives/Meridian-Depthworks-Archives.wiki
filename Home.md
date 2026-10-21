@@ -14,6 +14,7 @@ Welcome to the **Meridian Depthworks Archives**, the lore wiki for Parafield Sci
 | Area | Pages |
 |---|---|
 | **Organization** | [[Parafield Corp]] |
+| **Institution** | [[Parliament]], [[High Court|High-Court]] |
 | **Facility** | [[Meridian Depthworks Centre]] |
 | **Technology** | [[S F R Mark I]], [[HSDR-1000]] |
 | **Project** | [[Vitals Initiative]] |

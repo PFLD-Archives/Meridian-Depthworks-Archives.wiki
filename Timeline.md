@@ -6,7 +6,7 @@ Chronology of dated references with placement for undated technical doctrine.
 |---|---|---|
 | 1612 | The Meridian Commonwealth established, one of several Kanji states and the one that endures | [[Government of United Columbus|Government-of-United-Columbus]] |
 | 1789 | Commonwealth becomes the People's Union of Meridia, the authoritarian Old Regime, ruled by the General Revolutionary Committee | [[Government of United Columbus|Government-of-United-Columbus]] |
-| 1881 | Batista's grandfather Columbus Needlemouse takes over, builds the democratic balance, state renamed United Columbus | [[Government of United Columbus|Government-of-United-Columbus]] |
+| 1881 | Batista's grandfather Columbus Needlemouse takes over, builds the democratic balance, establishes the High Court, state renamed United Columbus | [[Government of United Columbus|Government-of-United-Columbus]] |
 | 1890s | Parafield Woodworks founded | [[Parafield Corp]] |
 | 1910s | Batista Cakewalk (then Theodore Needlemouse) becomes Prime Minister after his grandfather's death | [[Government of United Columbus|Government-of-United-Columbus]] |
 | 1914 to 1918 | First World War. United Columbus stays neutral. G.R.C. drains and sabotages Germany from within | [[General Revolutionary Committee|General-Revolutionary-Committee]] |
@@ -17,7 +17,7 @@ Chronology of dated references with placement for undated technical doctrine.
 | 1970s | Theodore Needlemouse legally changes surname to Cakewalk, adopts Nigel as middle name | [[Batista Cakewalk|Batista-Cakewalk]] |
 | 82 | Sector D collapse, wing decertified | `VITALS-MEETING-001` |
 | Pre 86, five year run | Soul synthesis, V-1 to V-4 loss, V-5 stabilization to Leo | `VITALS-INITIATIVE`, `VITALS-DEEP-LOG` |
-| April 14 1986 | Parliament sanction, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
+| April 14 1986 | High Court special decree signed by the High Chancellor, Leo citizenship, heritage status | `AGREEMENT-MAIL` |
 | 1987 | Thermal Runaway to STI 10.0, golden glow, ejection save by Okafor, Moreau, Beckett and Kovac; Mark I decommissioned | `PSI-EMERGENCY-B-87`, `PSI-FUEL-MAT-001` |
 | June 15 1987 | Clyde Harry caught in maid outfit in Sector B break room | `1987/06-15/PSI-SEC-1987-0615.md` (in main repo) |
 | June 18 1987 | Batista meets Clyde, no disciplinary action, outfit kept | `1987/06-18/PSI-MEET-1987-0618.md` (in main repo) |

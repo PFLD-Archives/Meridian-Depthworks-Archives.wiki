@@ -17,8 +17,9 @@ This page is the quick roster. Solo profiles live in the Characters folder with 
 * [[Clyde Harry|Clyde-Harry]] Shy scientist (1972 to 2024), David's close friend
 * [[Patrick Anderson|Patrick-Anderson]] P.S.O personnel (1968 to 2019), murdered
 * [[Leo Cakewalk|Leo-Cakewalk]] Sole Vitals survivor, citizen and heir
-* [[High Chancellor|High-Chancellor]] Voice of Parliament sanction
+* [[High Chancellor|High-Chancellor]] Voice of Parliament sanction, Chief Justice of the High Court
 * [[Parliament]] Legislative body, constitutional check on Parafield
+* [[High Court|High-Court]] The Council, supreme and constitutional court
 
 ## Batista Nigel Cakewalk
 
@@ -112,7 +113,7 @@ Full profile: [[Ruby Roberson|Ruby-Roberson]]
 
 ## High Chancellor
 
-Office of the Parliament of United Columbus. Voice of the sanction letter.
+Office of the Parliament of United Columbus, and the same office presides over the [[High Court|High Court]], the Council, as Chief Justice. Voice of the sanction letter.
 
 Grants citizenship, registration, and heritage status, then invokes Batista's grandfather and warns against trading survival for tyranny. Blessing and boundary in one letter.
 

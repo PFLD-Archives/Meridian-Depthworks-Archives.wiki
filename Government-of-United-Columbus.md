@@ -10,7 +10,7 @@ United Columbus is a **parliamentary republic with a dominant executive**. Its i
 | **Flag** | Orange sunburst field carrying the navy-and-cream national seal |
 | **Head of government** | Prime Minister [[Batista Cakewalk|Batista-Cakewalk]] (in office since the 1910s) |
 | **Legislature** | [[Parliament]], led by the [[High Chancellor|High-Chancellor]] |
-| **Judiciary** | High Court |
+| **Judiciary** | [[High Court|High Court]] (the Council), presided over by the same office |
 | **Elections** | TBA |
 | **Classification** | Democratic constitutional state under extreme security strain |
 | **Economic backbone** | [[Parafield Corp|Parafield-Corp]] (about 80 percent of national power) |
@@ -32,12 +32,13 @@ Batista Cakewalk is both Prime Minister and CEO of Parafield Corp. Parliament is
 * **Mutual override.** The High Court and the Prime Minister can each overrule the other, but only with strong reasoning.
 * **Deadlock.** If the Prime Minister and the High Court cannot agree, the proposal is either scrapped (rare) or put to public consultation and expert advisory opinion.
 * **Parliament.** Controls the budget, sanctions classified national projects, holds oversight hearings and can compel disclosure. See [[Parliament]].
+* **The Council.** The High Court is the constitutional court and the third leg of the balance Columbus Needlemouse built in 1881. It is presided over by the [[High Chancellor|High-Chancellor]], who also heads Parliament, so the legislative and judicial checks on the Prime Minister sit in the same hands. See [[High Court|High-Court]].
 
 ## History of the state
 
 * **1612: The Meridian Commonwealth.** One of several Kanji states of the era, a loose union of settlements around Meridian. It is the one that endures and becomes the ancestor of United Columbus.
 * **1789: The People's Union of Meridia (the Old Regime).** The Commonwealth collapses into a single-party state ruled by the [[General Revolutionary Committee|General-Revolutionary-Committee]]. It is authoritarian, and its system resembles communism.
-* **1881: United Columbus.** Batista's grandfather, **Columbus Needlemouse**, takes over, dismantles the Old Regime and its ruling committee, and builds the democratic balance of powers. Committee loyalists flee abroad. The state is renamed United Columbus after him and in honor of the united provinces.
+* **1881: United Columbus.** Batista's grandfather, **Columbus Needlemouse**, takes over, dismantles the Old Regime and its ruling committee, and builds the democratic balance of powers: Parliament, the executive, and the [[High Court|High Court]] as the third leg. Committee loyalists flee abroad. The state is renamed United Columbus after him and in honor of the united provinces.
 * **1890s:** Parafield Woodworks is founded and helps fund the new government. See [[Parafield Corp|Parafield-Corp]].
 * **1910s:** After his grandfather's death, Batista becomes Prime Minister. He took the post out of fear that the country would slide back into authoritarian rule. He does not enjoy politics.
 
@@ -53,7 +54,7 @@ United Columbus stayed out of the First World War. During the Second World War t
 
 * **Elections.** TBA. Whether the Prime Minister faces real elections decides how the state is classified.
 * **Term limits and removal.** Undefined.
-* **Succession.** Leo Cakewalk holds recognized succession rights (see [[High Chancellor|High-Chancellor]]).
+* **Succession.** Leo Cakewalk holds recognized succession rights (see [[High Chancellor|High-Chancellor]]). The High Court has no established procedure for certifying a successor to the executive office.
 
 ## Notes
 
