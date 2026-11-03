@@ -25,6 +25,11 @@ Chronology of dated references with placement for undated technical doctrine.
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
 | 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | `1992/03-14/Log-Public-Disclosures.md` |
 | 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | `1992/03-14/Log-Public-Disclosures.md` |
+| 2013, about 6 weeks before March 14 | Citrus Technologies' team discovers stable PLR output in isotope derivatives | `CTI-MEET-001` |
+| March 14 2013 | Marcus Hale calls Batista about the 11-day-stable S.F.M x20 prototype | `CTI-CALL-001` |
+| March 21 2013 | S.F.M x20 demonstration at Fairview; Batista proposes a grid trial | `CTI-MEET-001` |
+| March 25 2013 | Grid interconnection begins, 3-week trial period | `CTI-MEET-001` |
+| April 15 2013 | 22-day trial completes clean; Batista declares the project a success | `CTI-CALL-002` |
 | 2015 | Batista proposes the Quality of Life Initiative. High Court raises a conflict-of-interest objection, public consultation follows, Parliament approves | [[FAMA]] |
 | 2016 | Public hospital upgrades begin. FAMA incorporated with Parafield, Citrus and National Electrodynamics | [[FAMA]] |
 | 2018 | Fairview Advanced Medical Association opens | [[FAMA]] |

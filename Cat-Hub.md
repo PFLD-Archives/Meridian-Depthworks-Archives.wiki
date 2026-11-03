@@ -36,6 +36,7 @@ All wiki categories. Each category page lists its member pages.
 * [[Logs|Cat-Logs]]
 * [[2019|Cat-2019]]
 * [[2023|Cat-2023]]
+* [[2013|Cat-2013]]
 * [[Chronology|Cat-Chronology]]
 * [[Weapons|Cat-Weapons]]
 

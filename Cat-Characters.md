@@ -23,9 +23,6 @@
 * [[Ana Kovac|Ana-Kovac]]
 * [[Danny Kim|Danny-Kim]]
 * [[Joey Park|Joey-Park]]
-
-[[All categories|Cat-Hub]]
-
 * [[Frank Osei|Frank-Osei]]
 * [[Maria Santos|Maria-Santos]]
 * [[Dana Whitfield|Dana-Whitfield]]
@@ -49,3 +46,8 @@
 * [[Gus Tran|Gus-Tran]]
 * [[Diane Cross|Diane-Cross]]
 * [[Gerald Pike|Gerald-Pike]]
+* [[Marcus Hale|Marcus-Hale]]
+* [[Yuna Calloway|Yuna-Calloway]]
+* [[Simo Edward|Simo-Edward]]
+
+[[All categories|Cat-Hub]]

@@ -2,8 +2,8 @@
 
 ## Pages
 
-* `2019/10-14/FAMS-Thorne-Confrontation.md`
-* `2019/11-12/FAMS-Java-Confrontation.md`
-* `2023/11-14/FAMS-Open-Source-Discovery.md`
+* [[FAMS Thorne Confrontation|FAMS-Thorne-Confrontation]]
+* [[FAMS Java Confrontation|FAMS-Java-Confrontation]]
+* [[FAMS Open Source Discovery|FAMS-Open-Source-Discovery]]
 
 [[All categories|Cat-Hub]]

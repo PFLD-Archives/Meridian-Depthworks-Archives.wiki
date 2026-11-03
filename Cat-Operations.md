@@ -16,9 +16,6 @@
 * [[Ana Kovac|Ana-Kovac]]
 * [[Danny Kim|Danny-Kim]]
 * [[Joey Park|Joey-Park]]
-
-[[All categories|Cat-Hub]]
-
 * [[Peter Salmi|Peter-Salmi]]
 * [[Rosa Jimenez|Rosa-Jimenez]]
 * [[Amy Bell|Amy-Bell]]
@@ -42,3 +39,6 @@
 * [[Eddie Marsh|Eddie-Marsh]]
 * [[Priya Nair|Priya-Nair]]
 * [[Paul Adeyemi|Paul-Adeyemi]]
+* [[Yuna Calloway|Yuna-Calloway]]
+
+[[All categories|Cat-Hub]]
