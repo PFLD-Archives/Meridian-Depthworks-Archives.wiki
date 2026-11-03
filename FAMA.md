@@ -1,6 +1,6 @@
 # Fairview Advanced Medical Association
 
-The **Fairview Advanced Medical Association (FAMA)** is a private hospital and medical research institution in Fairview, United Columbus. It was founded as the flagship of the Quality of Life Initiative and is funded by three partners: Parafield Corp, Citrus Technologies Inc. and National Electrodynamics. It is not related to [[FAMS|F.A.M.S.]], the Meridian facility AI.
+The **Fairview Advanced Medical Association (FAMA)** is a private hospital and medical research institution in Fairview, United Columbus. It was founded as the flagship of the Quality of Life Initiative and is funded by three partners: Parafield Corp, Citrus Technologies Inc. and National Electrodynamics. It is not related to [[F.A.M.S.|FAMS]], the Meridian facility AI.
 
 | Fairview Advanced Medical Association | |
 |---|---|
@@ -29,7 +29,7 @@ Parafield manufactures its own isotopes internally. National Electrodynamics doe
 
 ## N.U.R.A.
 
-**N.U.R.A.** (Neural Unit for Recovery and Assistance) is FAMA's resident AI, built by Citrus Technologies. It handles patient monitoring, surgical assistance, scheduling and facility security. It is friendly and patient-facing, and it is not related to [[FAMS|F.A.M.S.]].
+**N.U.R.A.** (Neural Unit for Recovery and Assistance) is FAMA's resident AI, built by Citrus Technologies. It handles patient monitoring, surgical assistance, scheduling and facility security. It is friendly and patient-facing, and it is not related to [[F.A.M.S.|FAMS]].
 
 ## Quality of Life Initiative
 
