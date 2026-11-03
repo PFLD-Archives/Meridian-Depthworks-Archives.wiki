@@ -41,6 +41,7 @@ Batista Cakewalk is both Prime Minister and CEO of Parafield Corp. Parliament is
 * **1881: United Columbus.** Batista's grandfather, **Columbus Needlemouse**, takes over, dismantles the Old Regime and its ruling committee, and builds the democratic balance of powers: Parliament, the executive, and the [[High Court|High Court]] as the third leg. Committee loyalists flee abroad. The state is renamed United Columbus after him and in honor of the united provinces.
 * **1890s:** Parafield Woodworks is founded and helps fund the new government. See [[Parafield Corp|Parafield-Corp]].
 * **1910s:** After his grandfather's death, Batista becomes Prime Minister. He took the post out of fear that the country would slide back into authoritarian rule. He does not enjoy politics.
+* **2015: Quality of Life Initiative.** Batista proposes upgraded public hospitals, improved education and a private research hospital in Fairview. The High Court objects on conflict of interest, the proposal goes to public consultation, and Parliament approves. See [[FAMA]].
 
 ## Parafield and the state
 

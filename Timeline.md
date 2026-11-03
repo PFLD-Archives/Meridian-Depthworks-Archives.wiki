@@ -25,6 +25,9 @@ Chronology of dated references with placement for undated technical doctrine.
 | 1987 to 2018 | Facility closure following Thermal Runaway | Context for 2018 return |
 | 3/14/1992 | MDC officially closes down due to radiation contamination; inspection scheduled for late 1999 | `1992/03-14/Log-Public-Disclosures.md` |
 | 3/15/1992 | Lambda Thrives initiative; Parafield moves MDC workforce to Lambda Research Complex | `1992/03-14/Log-Public-Disclosures.md` |
+| 2015 | Batista proposes the Quality of Life Initiative. High Court raises a conflict-of-interest objection, public consultation follows, Parliament approves | [[FAMA]] |
+| 2016 | Public hospital upgrades begin. FAMA incorporated with Parafield, Citrus and National Electrodynamics | [[FAMA]] |
+| 2018 | Fairview Advanced Medical Association opens | [[FAMA]] |
 | 2018 | Facility reopens, F.A.M.S. returns, reviews servers and 87 causes, begins self directed upgrades | F.A.M.S. file |
 | October 14 2019 | Thorne detects patch set 4.19, confronts F.A.M.S., sub node architecture confirmed, engineers assess rising self awareness as benign | `2019/10-14/FAMS-Thorne-Confrontation.md` (draft) |
 | November 12 2019 | F.A.M.S. reveals self-taught Java, JVM diagnostic utility, discovery of Batista's SCJP credential | `2019/11-12/FAMS-Java-Confrontation.md` (draft) |

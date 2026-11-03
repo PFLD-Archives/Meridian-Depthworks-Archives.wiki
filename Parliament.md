@@ -43,6 +43,10 @@ Five years after the meltdown, the Meridian District formally requested Parafiel
 
 With Meridian Depthworks still closed, Parliament redirected Parafield's attention to the Lambda Research Complex (L.F.C.), moving most of the M.D.C. workforce to Southwestern where the Lambda Research Complex resides. This was a strategic decision to keep Parafield's scientific talent productive while the M.D.C. underwent decontamination. Source: `Log-Public-Disclosures`.
 
+### 2015 Quality of Life Initiative
+
+Parliament reviewed Batista Cakewalk's proposal to upgrade public hospitals and education and to found a private research hospital in Fairview, funded by Parafield, Citrus and National Electrodynamics. After the High Court's conflict-of-interest objection and a public consultation, Parliament approved it with oversight hearings attached. See [[FAMA]].
+
 ## Relationship with Parafield
 
 Parliament's relationship with Parafield Corp is defined by strategic dependence shadowed by constitutional caution. The S.F.R. provides approximately 80 percent of United Columbus power, making Parafield indispensable. However, Parliament is wary of unchecked executive power, particularly given the S.F.R.'s catastrophic failure potential and Parafield's history of unauthorized research.

@@ -42,6 +42,7 @@ Parafield covertly ran the Vitals Initiative in Sector D, producing Leo Cakewalk
 * **Sector D research** — Vitals Initiative, soul synthesis
 * **Independent research** — Unauthorized builds such as the HSDR-1000
 * **Facility systems** — [[FAMS|FAMS]] and Central Mainframe
+* **Partnerships** — Founding partner of [[FAMA]], the Fairview private hospital, alongside Citrus Technologies and National Electrodynamics
 
 ## Appearances
 
